@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Meter product">
+  <rect width="640" height="420" rx="44" fill="#f3f8ff"/>
+  <circle cx="320" cy="205" r="104" fill="#0b63f6"/>
+  <circle cx="320" cy="205" r="72" fill="#eef6ff"/>
+  <path d="M320 205l42-50" stroke="#082a62" stroke-width="14" stroke-linecap="round"/>
+  <path d="M230 265h180" stroke="#082a62" stroke-width="34" stroke-linecap="round"/>
+  <text x="320" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0a2452">Meters</text>
+</svg>

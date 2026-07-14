@@ -1,0 +1,545 @@
+{
+  "schema": "waterworks.relationships.v1",
+  "updatedAt": "2026-07-14T16:19:11.080615+00:00",
+  "records": [
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t-t1-7",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t-t1-7",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-flare-90-32",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-flare-90-32",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-g05-54",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-g05-54",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-l-l1-78",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-l-l1-78",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-dr-41-81",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-dr-41-81",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-gland-k1-92",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-gland-k1-92",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-b16-1-94",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-b16-1-94",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-h20-105",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-h20-105",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-o-16-47",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-o-16-47",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-bio4-2",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-bio4-2",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-a21-11-3",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-a21-11-3",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-approved-c153-6",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-approved-c153-6",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-h-j1-7",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-h-j1-7",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-s27-12",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-s27-12",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-approved-c110-17",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-approved-c110-17",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-p64-17",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-p64-17",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-y-2m-18",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-y-2m-18",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-weights-c110-23",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-weights-c110-23",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-wa-c153-a21-53-24",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-wa-c153-a21-53-24",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-s-500-27",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-s-500-27",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-o51-29",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-o51-29",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-p-90-33",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-p-90-33",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-q-14-39",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-q-14-39",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-mss-sp-45-40",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-mss-sp-45-40",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t-45-40",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t-45-40",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-fittings-c110-41",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-fittings-c110-41",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-bends-c110-42",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-bends-c110-42",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-tees-c110-44",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-tees-c110-44",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-reducers-c110-45",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-reducers-c110-45",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-laterals-c110-46",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-laterals-c110-46",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-upc-670610-54",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-upc-670610-54",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-j-g05-54",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-j-g05-54",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-submittal-100-56",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-submittal-100-56",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-iso-2531-56",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-iso-2531-56",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-iso-9001-2015-56",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-iso-9001-2015-56",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-j-k2-57",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-j-k2-57",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-1000-57",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-1000-57",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t5080-57",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t5080-57",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-1000s-62",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-1000s-62",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t5090-63",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t5090-63",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t3850-63",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t3850-63",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-dr14-63",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-dr14-63",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-step6-64",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-step6-64",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-pvc0-d2241-65",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-pvc0-d2241-65",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-2000-66",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-2000-66",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-r14-66",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-r14-66",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-dri4-67",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-dri4-67",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-2000s-72",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-2000s-72",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-wa-t7900-72",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-wa-t7900-72",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-1500-75",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-1500-75",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-tt-850-75",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-tt-850-75",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-a2151-76",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-a2151-76",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-4000-77",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-4000-77",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t-95-78",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t-95-78",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-3000pp-80",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-3000pp-80",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-r18-82",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-r18-82",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-dr25-82",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-dr25-82",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-3000mj-83",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-3000mj-83",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-call-14-74-84",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-call-14-74-84",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-series-3000p0-85",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-series-3000p0-85",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-c27-86",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-c27-86",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-a21-10-92",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-a21-10-92",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-nfpa-13-24-92",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-nfpa-13-24-92",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-mh16439-92",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-mh16439-92",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-nfpa13-24-93",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-nfpa13-24-93",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-and-c900-94",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-and-c900-94",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-sp-60-94",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-sp-60-94",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-a21-4-94",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-a21-4-94",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-a21-53-95",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-a21-53-95",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-n140-1211-96",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-n140-1211-96",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-t6500-96",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-t6500-96",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-mj-80-90-97",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-mj-80-90-97",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-o72-98",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-o72-98",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-x-45-100",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-x-45-100",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-unc2a-100",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-unc2a-100",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-c111-a21-11-12-102",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-c111-a21-11-12-102",
+      "confidence": 1
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2-tyler-union-f-28-102",
+      "type": "catalog-product",
+      "sourceId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "targetId": "tyler-union-f-28-102",
+      "confidence": 1
+    }
+  ]
+}

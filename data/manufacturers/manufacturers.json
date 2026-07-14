@@ -1,0 +1,309 @@
+{
+  "schema": "waterworks.manufacturers.v1",
+  "updatedAt": "2026-07-14T16:19:11.007696+00:00",
+  "records": [
+    {
+      "id": "ads",
+      "name": "ADS",
+      "logo": "ADS",
+      "description": "Stormwater, sanitary, and drainage infrastructure manufacturer focused on HDPE pipe, basins, chambers, and retention systems.",
+      "website": "https://www.adspipe.com",
+      "productCount": 1,
+      "catalogCount": 1,
+      "downloads": [
+        "Stormwater catalog",
+        "Drainage handbook"
+      ],
+      "specifications": [
+        "AASHTO M294",
+        "ASTM F2306"
+      ],
+      "featuredProducts": [
+        "storm-ads-n12-18",
+        "storm-catch-basin-24"
+      ]
+    },
+    {
+      "id": "mueller",
+      "name": "Mueller",
+      "logo": "M",
+      "description": "Water infrastructure manufacturer known for resilient wedge gate valves, hydrants, tapping sleeves, and control products.",
+      "website": "https://www.muellerwp.com",
+      "productCount": 1,
+      "catalogCount": 1,
+      "downloads": [
+        "Waterworks catalog",
+        "Hydrant O&M manual"
+      ],
+      "specifications": [
+        "AWWA C502",
+        "AWWA C509",
+        "AWWA C550"
+      ],
+      "featuredProducts": [
+        "h-super-centurion-5",
+        "v-gate-rw-06"
+      ]
+    },
+    {
+      "id": "ford-meter-box",
+      "name": "Ford Meter Box",
+      "logo": "F",
+      "description": "Manufacturer of service brass, meter setting equipment, service saddles, couplings, and meter boxes.",
+      "website": "https://www.fordmeterbox.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Service brass catalog",
+        "Meter setting catalog"
+      ],
+      "specifications": [
+        "AWWA C800",
+        "NSF 61",
+        "NSF 372"
+      ],
+      "featuredProducts": [
+        "s-service-saddle-06",
+        "brass-corp-1",
+        "curb-stop-1"
+      ]
+    },
+    {
+      "id": "tyler-union",
+      "name": "Tyler Union",
+      "logo": "TU",
+      "description": "Ductile iron pipe fittings manufacturer supporting compact MJ fittings, restraints, and pressure pipe appurtenances.",
+      "website": "https://www.tylerunion.com",
+      "productCount": 78,
+      "catalogCount": 2,
+      "downloads": [
+        "Compact fittings catalog",
+        "Submittal sheets"
+      ],
+      "specifications": [
+        "AWWA C153",
+        "AWWA C110",
+        "AWWA C111"
+      ],
+      "featuredProducts": [
+        "f-mj-tee-08x06",
+        "f-mj-tee-08",
+        "f-mj-bend-08-90"
+      ]
+    },
+    {
+      "id": "romac",
+      "name": "Romac",
+      "logo": "R",
+      "description": "Repair, connection, and transition product manufacturer for clamps, couplings, saddles, flange adapters, and restraint systems.",
+      "website": "https://www.romac.com",
+      "productCount": 1,
+      "catalogCount": 1,
+      "downloads": [
+        "Repair products catalog",
+        "OD charts"
+      ],
+      "specifications": [
+        "AWWA C219",
+        "AWWA C230"
+      ],
+      "featuredProducts": [
+        "r-repair-clamp-08",
+        "c-coupling-08",
+        "f-flange-adapter-08"
+      ]
+    },
+    {
+      "id": "jm-eagle",
+      "name": "JM Eagle",
+      "logo": "JM",
+      "description": "PVC and HDPE pipe manufacturer serving potable water, sewer, irrigation, electrical, and industrial markets.",
+      "website": "https://www.jmeagle.com",
+      "productCount": 1,
+      "catalogCount": 1,
+      "downloads": [
+        "Pressure pipe catalog",
+        "Sewer pipe catalog"
+      ],
+      "specifications": [
+        "AWWA C900",
+        "AWWA C906",
+        "ASTM D3034"
+      ],
+      "featuredProducts": [
+        "p-c900-08",
+        "p-hdpe-dr11-06",
+        "sewer-sdr35-08"
+      ]
+    },
+    {
+      "id": "ebaa",
+      "name": "EBAA",
+      "logo": "E",
+      "description": "Joint restraint manufacturer known for wedge-action restraint glands, restraints, and pipe restraint engineering resources.",
+      "website": "https://www.ebaa.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Restraint catalog",
+        "Engineering calculator notes"
+      ],
+      "specifications": [
+        "AWWA C111",
+        "UL Listed"
+      ],
+      "featuredProducts": [
+        "restraint-megalug-08"
+      ]
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "logo": "S",
+      "description": "Supplier of fittings, restraints, pipe accessories, and waterworks hardware for municipal distribution systems.",
+      "website": "https://www.sigmaco.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Fittings catalog",
+        "Restraints catalog"
+      ],
+      "specifications": [
+        "AWWA C153",
+        "AWWA C110"
+      ],
+      "featuredProducts": []
+    },
+    {
+      "id": "star-pipe",
+      "name": "Star Pipe",
+      "logo": "SP",
+      "description": "Manufacturer of ductile iron fittings, restraint products, and pipe accessories for water and wastewater systems.",
+      "website": "https://www.starpipeproducts.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Fittings catalog",
+        "Restraint catalog"
+      ],
+      "specifications": [
+        "AWWA C153",
+        "AWWA C111"
+      ],
+      "featuredProducts": []
+    },
+    {
+      "id": "us-pipe",
+      "name": "US Pipe",
+      "logo": "US",
+      "description": "Ductile iron pipe, fittings, restrained joint pipe, and fabricated waterworks products for transmission and distribution.",
+      "website": "https://www.uspipe.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Pipe catalog",
+        "Restrained joint guide"
+      ],
+      "specifications": [
+        "AWWA C151",
+        "AWWA C104"
+      ],
+      "featuredProducts": []
+    },
+    {
+      "id": "american-flow-control",
+      "name": "American Flow Control",
+      "logo": "AFC",
+      "description": "Valve and hydrant manufacturer supporting resilient wedge valves, fire hydrants, and municipal water systems.",
+      "website": "https://www.americanflowcontrol.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Valve catalog",
+        "Hydrant catalog"
+      ],
+      "specifications": [
+        "AWWA C502",
+        "AWWA C509"
+      ],
+      "featuredProducts": []
+    },
+    {
+      "id": "kennedy",
+      "name": "Kennedy",
+      "logo": "K",
+      "description": "Manufacturer of gate valves, hydrants, indicator posts, and waterworks control products.",
+      "website": "https://www.kennedyvalve.com",
+      "productCount": 1,
+      "catalogCount": 0,
+      "downloads": [
+        "Kennedy valve catalog"
+      ],
+      "specifications": [
+        "AWWA C509",
+        "AWWA C502"
+      ],
+      "featuredProducts": [
+        "v-gate-rw-08"
+      ]
+    },
+    {
+      "id": "clow",
+      "name": "Clow",
+      "logo": "C",
+      "description": "Hydrant, valve, and waterworks iron manufacturer serving municipal distribution and fire protection systems.",
+      "website": "https://www.clowvalve.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Hydrant catalog",
+        "Valve catalog"
+      ],
+      "specifications": [
+        "AWWA C502",
+        "AWWA C509"
+      ],
+      "featuredProducts": [
+        "h-medallion-5"
+      ]
+    },
+    {
+      "id": "avk",
+      "name": "AVK",
+      "logo": "AVK",
+      "description": "Global valve, hydrant, and accessory manufacturer focused on water, wastewater, gas, and fire protection infrastructure.",
+      "website": "https://www.avkvalves.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Valve catalog",
+        "Hydrant catalog"
+      ],
+      "specifications": [
+        "AWWA C509",
+        "AWWA C515"
+      ],
+      "featuredProducts": []
+    },
+    {
+      "id": "smith-blair",
+      "name": "Smith Blair",
+      "logo": "SB",
+      "description": "Repair clamps, couplings, tapping sleeves, and joining products for municipal water and wastewater systems.",
+      "website": "https://www.smith-blair.com",
+      "productCount": 0,
+      "catalogCount": 0,
+      "downloads": [
+        "Repair catalog",
+        "Couplings catalog"
+      ],
+      "specifications": [
+        "AWWA C219",
+        "AWWA C230"
+      ],
+      "featuredProducts": [
+        "flange-gasket-08"
+      ]
+    }
+  ]
+}

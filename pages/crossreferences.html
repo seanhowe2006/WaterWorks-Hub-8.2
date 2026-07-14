@@ -1,0 +1,61 @@
+<section class="cross-reference-page page-section" data-page="crossreferences">
+  <div class="xref-hero glass-panel">
+    <div>
+      <span class="eyebrow">Cross Reference Engine</span>
+      <h1>Manufacturer Equivalency Workspace</h1>
+      <p>Search, compare, and review equivalent waterworks products using manufacturer, part number, category, material, pressure class, connection type, size, source catalog, and confidence signals.</p>
+    </div>
+    <button class="primary-button" data-action="xref-import"><span data-icon="upload"></span> Import Crosswalk</button>
+  </div>
+
+  <div id="crossReferenceStats" class="knowledge-stats"></div>
+
+  <form id="crossReferenceSearchForm" class="xref-search-panel glass-panel">
+    <label class="large-search">
+      <span data-icon="search"></span>
+      <input id="crossReferenceSearchInput" type="search" placeholder="Search manufacturer, part number, description, category, material, size...">
+    </label>
+    <div class="xref-filter-row">
+      <label>
+        <span>Manufacturer</span>
+        <select id="xrefManufacturerFilter"></select>
+      </label>
+      <label>
+        <span>Category</span>
+        <select id="xrefCategoryFilter"></select>
+      </label>
+      <label>
+        <span>Verification</span>
+        <select id="xrefVerificationFilter"></select>
+      </label>
+      <button class="secondary-button" type="button" data-action="xref-clear-history"><span data-icon="eraser"></span> Clear History</button>
+    </div>
+  </form>
+
+  <div class="xref-layout">
+    <section class="xref-results-panel">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Results</span>
+          <h2 id="crossReferenceResultMeta">Cross reference matches</h2>
+        </div>
+      </div>
+      <div id="crossReferenceResults" class="xref-grid"></div>
+    </section>
+
+    <aside class="xref-sidebar">
+      <div class="xref-side-card glass-panel">
+        <div class="card-heading">
+          <span><small>History</small><strong>Recently Reviewed</strong></span>
+        </div>
+        <div id="crossReferenceHistory" class="knowledge-list"></div>
+      </div>
+      <div class="xref-side-card glass-panel">
+        <div class="card-heading">
+          <span><small>Importer</small><strong>Future Pipeline</strong></span>
+        </div>
+        <div id="crossReferenceImporter" class="xref-importer"></div>
+      </div>
+    </aside>
+  </div>
+</section>

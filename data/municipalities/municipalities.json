@@ -1,0 +1,42 @@
+{
+  "schema": "waterworks.municipalities.v1",
+  "updatedAt": "2026-07-10T00:00:00-06:00",
+  "records": [
+    {
+      "id": "lehi-city-water",
+      "name": "Lehi City Water",
+      "approvedProductIds": ["v-gate-rw-08", "f-mj-tee-08x06", "p-c900-08", "h-super-centurion-5"],
+      "approvedManufacturers": ["Kennedy", "Mueller", "Tyler Union", "JM Eagle", "EBAA"],
+      "categories": ["Pipe", "Fittings", "Valves", "Hydrants", "Supplies"],
+      "restrictions": ["Use blue tracer wire on all nonmetallic water mains.", "Gate valves must open left unless otherwise approved."],
+      "requiredSpecifications": ["AWWA C509", "AWWA C900", "AWWA C153", "NSF 61"],
+      "requiredMaterials": ["Ductile Iron", "PVC", "Stainless Steel"],
+      "notes": "Submit catalog cut sheets with source page and manufacturer certification.",
+      "futureStandardDrawings": ["Lehi W-01 Water Main", "Lehi W-04 Hydrant Assembly"]
+    },
+    {
+      "id": "provo-public-works",
+      "name": "Provo Public Works",
+      "approvedProductIds": ["v-gate-rw-08", "r-repair-clamp-08", "p-c900-08"],
+      "approvedManufacturers": ["Kennedy", "Mueller", "Romac", "Smith Blair", "JM Eagle"],
+      "categories": ["Pipe", "Valves", "Repair", "Supplies"],
+      "restrictions": ["Repair clamps require OD verification before approval.", "PVC pipe substitutions require engineer review."],
+      "requiredSpecifications": ["AWWA C509", "AWWA C900", "AWWA C230"],
+      "requiredMaterials": ["Ductile Iron", "PVC", "Stainless Steel"],
+      "notes": "Emergency repair products may be accepted after inspector review.",
+      "futureStandardDrawings": ["Provo W-12 Valve Box", "Provo W-20 Emergency Repair"]
+    },
+    {
+      "id": "denver-water",
+      "name": "Denver Water",
+      "approvedProductIds": ["storm-ads-n12-18", "p-c900-08", "f-mj-tee-08x06"],
+      "approvedManufacturers": ["ADS", "JM Eagle", "Tyler Union", "Sigma", "Star Pipe"],
+      "categories": ["Pipe", "Storm", "Fittings"],
+      "restrictions": ["Storm pipe joint class must match approved drainage detail.", "Fittings must include compatible MJ accessories."],
+      "requiredSpecifications": ["AASHTO M294", "ASTM F2306", "AWWA C153", "AWWA C900"],
+      "requiredMaterials": ["HDPE", "PVC", "Ductile Iron"],
+      "notes": "Storm and potable water products follow separate approved product workflows.",
+      "futureStandardDrawings": ["DW Storm-18", "DW Water-03"]
+    }
+  ]
+}

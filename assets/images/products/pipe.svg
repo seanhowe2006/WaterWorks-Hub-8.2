@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Pipe product">
+  <rect width="640" height="420" rx="44" fill="#edf7ff"/>
+  <ellipse cx="210" cy="210" rx="112" ry="98" fill="#0b63f6"/>
+  <ellipse cx="210" cy="210" rx="58" ry="50" fill="#061328"/>
+  <path d="M210 112h245c66 0 120 44 120 98s-54 98-120 98H210" fill="#197cff"/>
+  <ellipse cx="455" cy="210" rx="120" ry="98" fill="#0b63f6"/>
+  <ellipse cx="455" cy="210" rx="62" ry="50" fill="#061328"/>
+  <text x="320" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0a2452">Pipe</text>
+</svg>

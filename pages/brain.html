@@ -1,0 +1,55 @@
+<section class="brain-page page-section" data-page="brain">
+  <div class="brain-app glass-panel">
+    <aside class="brain-sidebar">
+      <div class="brain-sidebar__top">
+        <button class="primary-button" data-action="brain-new-chat"><span data-icon="plus"></span> New Chat</button>
+        <label class="mini-search"><span data-icon="search"></span><input id="brainConversationSearch" type="search" placeholder="Search conversations"></label>
+      </div>
+      <div class="brain-conversation-actions">
+        <button data-action="brain-rename"><span data-icon="edit-3"></span> Rename</button>
+        <button data-action="brain-export"><span data-icon="download"></span> Export</button>
+        <button data-action="brain-import"><span data-icon="upload"></span> Import</button>
+        <button data-action="brain-delete"><span data-icon="trash"></span> Delete</button>
+      </div>
+      <div id="brainConversationList" class="brain-conversation-list"></div>
+    </aside>
+    <main class="brain-main">
+      <header class="brain-main__header">
+        <div>
+          <span class="eyebrow">WaterWorks Hub AI</span>
+          <h1 id="brainTitle">Industry knowledge assistant</h1>
+        </div>
+        <div class="brain-main__actions">
+          <button class="secondary-button" data-action="brain-regenerate"><span data-icon="refresh-cw"></span> Regenerate</button>
+          <button class="secondary-button" data-action="brain-clear"><span data-icon="eraser"></span> Clear</button>
+        </div>
+      </header>
+      <div id="brainSuggestedPrompts" class="suggested-prompts"></div>
+      <section id="brainThread" class="brain-thread" aria-live="polite"></section>
+      <form class="brain-composer" data-brain-form>
+        <textarea id="brainInput" rows="3" placeholder="Ask about products, standards, assemblies, cross references, troubleshooting, projects..."></textarea>
+        <button class="primary-button" type="submit"><span data-icon="send"></span> Send</button>
+      </form>
+    </main>
+    <aside class="brain-activity-panel" aria-label="WaterWorks Hub AI activity">
+      <div class="activity-panel-card">
+        <div class="card-heading">
+          <span><small>AI Activity</small><strong>Reasoning Workflow</strong></span>
+        </div>
+        <div id="brainActivityList" class="brain-activity-list"></div>
+      </div>
+      <div class="activity-panel-card">
+        <div class="card-heading">
+          <span><small>Sources</small><strong>Knowledge Used</strong></span>
+        </div>
+        <div id="brainSourcesList" class="brain-source-list"></div>
+      </div>
+      <div class="activity-panel-card">
+        <div class="card-heading">
+          <span><small>Memory</small><strong>Recent Prompts</strong></span>
+        </div>
+        <div id="brainMemoryList" class="brain-memory-list"></div>
+      </div>
+    </aside>
+  </div>
+</section>

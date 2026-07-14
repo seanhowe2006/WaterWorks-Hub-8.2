@@ -1,0 +1,97 @@
+<section class="workspace-page page-section" data-page="dashboard">
+  <section class="workspace-hero">
+    <div class="welcome-block">
+      <span class="eyebrow"><span class="status-dot"></span>WaterWorks Hub Workspace</span>
+      <h1>Good Evening, Sean</h1>
+      <p>Welcome back to your enterprise waterworks command center.</p>
+    </div>
+    <aside class="workspace-owner glass-panel">
+      <div class="workspace-owner__top">
+        <span class="square-icon" data-icon="building-2"></span>
+        <div><strong>Acme Construction Co.</strong><small>Workspace Owner</small></div>
+      </div>
+      <div class="workspace-owner__stats">
+        <div><strong>12</strong><small>Users</small></div>
+        <div><strong>Enterprise</strong><small>Plan</small></div>
+      </div>
+      <button class="outline-button" type="button" data-route="/settings"><span data-icon="settings"></span> Workspace Settings</button>
+    </aside>
+  </section>
+
+  <section class="brain-cta glass-panel">
+    <span class="brain-orb" aria-hidden="true"></span>
+    <div>
+      <h2>Ask the WaterWorks Hub AI Assistant anything...</h2>
+      <p>Search products, build assemblies, check standards, compare options...</p>
+    </div>
+    <button class="primary-button" type="button" data-action="workspace-ask-brain"><span data-icon="sparkles"></span> Ask AI</button>
+    <form class="brain-cta__search" data-workspace-search-form>
+      <span data-icon="search"></span>
+      <input id="workspaceSearchInput" type="search" placeholder="Try: 8 inch MJ tee, C900 DR18 pipe, AWWA C153..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="inline-results" id="workspaceSearchResults" hidden></div>
+  </section>
+
+  <section class="workspace-grid">
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Continue Working</small><strong>Active work in progress</strong></span><button class="text-button" data-route="/projects">View all</button></div>
+      <div id="continueWorkingList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Recent Projects</small><strong>Bid and submittal packages</strong></span><button class="text-button" data-route="/projects">View all</button></div>
+      <div id="recentProjectsList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Recent Activity</small><strong>Workspace movement</strong></span><button class="text-button">View all</button></div>
+      <div id="activityFeed" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card quick-card">
+      <div class="card-heading"><span><small>Quick Actions</small><strong>Jump into core work</strong></span></div>
+      <div id="quickActions" class="quick-actions"></div>
+    </article>
+    <article class="glass-panel dashboard-card recent-searches-card">
+      <div class="card-heading"><span><small>Recent Searches</small><strong>Search history</strong></span><button class="text-button" data-action="clear-recent-searches">Clear</button></div>
+      <div id="recentSearchesList" class="chip-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Recent Products</small><strong>Product workflow history</strong></span><button class="text-button" data-route="/products">Browse</button></div>
+      <div id="recentProductsList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Pinned Products</small><strong>Always within reach</strong></span><button class="text-button" data-route="/products">Manage</button></div>
+      <div id="pinnedProductsList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Favorite Manufacturers</small><strong>Approved source network</strong></span><button class="text-button" data-route="/manufacturers">Directory</button></div>
+      <div id="favoriteManufacturersList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Notifications</small><strong>Recent workspace signals</strong></span><button class="text-button" data-action="show-notifications">Open</button></div>
+      <div id="dashboardNotificationsList" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>Knowledge Pipeline</small><strong>Recent imports</strong></span><button class="text-button" data-route="/knowledge">Open</button></div>
+      <div id="dashboardImportQueue" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card">
+      <div class="card-heading"><span><small>AI Activity</small><strong>Recent intelligence work</strong></span><button class="text-button" data-route="/brain">Open</button></div>
+      <div id="dashboardBrainActivity" class="stack-list"></div>
+    </article>
+    <article class="glass-panel dashboard-card favorites-card">
+      <div class="card-heading"><span><small>Favorite Products</small><strong>Frequently specified items</strong></span><button class="text-button" data-route="/products">Browse</button></div>
+      <div id="favoriteProductsGrid" class="favorite-products-grid"></div>
+    </article>
+    <article class="glass-panel dashboard-card brain-mini-card">
+      <div class="card-heading"><span><small>WaterWorks Hub AI</small><strong>How can I help today?</strong></span><button class="text-button" data-route="/brain">Ask anything</button></div>
+      <div id="workspaceBrainMini"></div>
+    </article>
+  </section>
+
+  <section class="workspace-footer">
+    <div id="statsFooter" class="stats-footer glass-panel"></div>
+    <aside class="system-status glass-panel">
+      <strong>System Status</strong><span class="status-dot good"></span><button class="icon-button" data-action="show-status"><span data-icon="chevron-right"></span></button>
+    </aside>
+  </section>
+</section>

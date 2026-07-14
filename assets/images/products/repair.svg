@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Repair product">
+  <rect width="640" height="420" rx="44" fill="#f5f9ff"/>
+  <path d="M140 225h360" stroke="#082a62" stroke-width="58" stroke-linecap="round"/>
+  <rect x="245" y="170" width="150" height="110" rx="22" fill="#d7e7ff" stroke="#0b63f6" stroke-width="18"/>
+  <path d="M275 154v142M365 154v142" stroke="#197cff" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0a2452">Repair</text>
+</svg>

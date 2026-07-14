@@ -1,0 +1,7 @@
+{
+  "schema": "waterworks.projects.v1",
+  "records": [
+    { "id": "prj-lehi", "name": "Lehi Water Main Extension", "owner": "Lehi City", "status": "Submittal Review", "linkedProducts": ["p-c900-08", "f-mj-tee-08x06", "v-gate-rw-08"], "linkedCatalogs": ["jm-eagle-pressure-pipe-2026", "tyler-union-compact-fittings-2026"], "knowledgeState": "Indexed" },
+    { "id": "prj-maple", "name": "Maple Ridge Subdivision", "owner": "Wasatch Engineering", "status": "Quote Draft", "linkedProducts": ["h-super-centurion-5", "v-gate-rw-06", "p-dip-350-06"], "linkedCatalogs": ["mueller-waterworks-2026"], "knowledgeState": "Material list draft" }
+  ]
+}

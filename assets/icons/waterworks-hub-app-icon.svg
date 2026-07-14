@@ -1,0 +1,14 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="56" fill="#020815"/>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#hubIconGradient)"/>
+  <path d="M62 78L88.8 176H117.3L127.4 120.8L137.7 176H166.1L194 78H164.8L153.1 139.3L141.8 78H113.3L102 139.3L90.4 78H62Z" fill="white"/>
+  <path d="M54 190C79.6 204 105.7 211 132.5 211C153.8 211 176.3 205.7 202 195" stroke="#DCEBFF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="195" cy="62" r="18" fill="#DCEBFF"/>
+  <defs>
+    <linearGradient id="hubIconGradient" x1="38" y1="30" x2="218" y2="226" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2388FF"/>
+      <stop offset="0.5" stop-color="#0B63F6"/>
+      <stop offset="1" stop-color="#072A62"/>
+    </linearGradient>
+  </defs>
+</svg>

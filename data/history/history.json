@@ -1,0 +1,8 @@
+{
+  "schema": "waterworks.history.v1",
+  "records": [
+    { "type": "catalog-page", "catalogId": "ads-stormwater-2026", "page": 27, "label": "ADS N-12 HDPE Storm Pipe", "viewedAt": "2026-07-10T08:30:00-06:00" },
+    { "type": "product", "productId": "f-mj-tee-08x06", "label": "8 x 6 MJ Reducing Tee", "viewedAt": "2026-07-10T08:18:00-06:00" },
+    { "type": "manufacturer", "manufacturerId": "mueller", "label": "Mueller", "viewedAt": "2026-07-10T08:05:00-06:00" }
+  ]
+}

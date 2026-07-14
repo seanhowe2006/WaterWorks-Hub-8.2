@@ -1,0 +1,1585 @@
+{
+  "schema": "waterworks.search-index.v1",
+  "updatedAt": "2026-07-14T16:19:11.098629+00:00",
+  "records": [
+    {
+      "id": "product:f-mj-tee-08x06",
+      "type": "product",
+      "title": "Mechanical Joint Reducing Tee",
+      "path": "/products/f-mj-tee-08x06",
+      "keywords": [
+        "10 in x 6 in",
+        "12 in x 8 in",
+        "8 in x 6 in",
+        "8x6 mj tee",
+        "Denver Water Approved Products",
+        "Ductile Iron",
+        "Fittings",
+        "Lehi City Water Standard 4.02",
+        "Mechanical Joint Reducing Tee",
+        "Tyler Union",
+        "hydrant branch tee",
+        "mechanical joint tee"
+      ]
+    },
+    {
+      "id": "product:v-gate-rw-08",
+      "type": "product",
+      "title": "Resilient Wedge Gate Valve",
+      "path": "/products/v-gate-rw-08",
+      "keywords": [
+        "10 in",
+        "12 in",
+        "6 in",
+        "8 in",
+        "8 inch gate valve",
+        "AWWA C509",
+        "AWWA C550",
+        "Ductile Iron",
+        "Kennedy",
+        "NSF 61",
+        "Resilient Wedge Gate Valve",
+        "Valves",
+        "mj gate valve",
+        "rwgv"
+      ]
+    },
+    {
+      "id": "product:storm-ads-n12-18",
+      "type": "product",
+      "title": "N-12 HDPE Storm Pipe",
+      "path": "/products/storm-ads-n12-18",
+      "keywords": [
+        "12 in",
+        "15 in",
+        "18 in",
+        "18 inch storm pipe",
+        "24 in",
+        "30 in",
+        "AASHTO M294",
+        "ADS",
+        "ASTM F2306",
+        "HDPE",
+        "Local stormwater detail",
+        "N-12 HDPE Storm Pipe",
+        "Storm",
+        "ads n12",
+        "corrugated hdpe"
+      ]
+    },
+    {
+      "id": "product:p-c900-08",
+      "type": "product",
+      "title": "C900 PVC Pressure Pipe",
+      "path": "/products/p-c900-08",
+      "keywords": [
+        "10 in",
+        "12 in",
+        "6 in",
+        "8 in",
+        "8 inch pvc",
+        "APWA tracer wire color code",
+        "AWWA C900",
+        "C900 PVC Pressure Pipe",
+        "JM Eagle",
+        "NSF 61",
+        "PVC",
+        "Pipe",
+        "blue pressure pipe",
+        "c900 dr18"
+      ]
+    },
+    {
+      "id": "product:r-repair-clamp-08",
+      "type": "product",
+      "title": "Stainless Steel Repair Clamp",
+      "path": "/products/r-repair-clamp-08",
+      "keywords": [
+        "10 in x 12 in",
+        "6 in x 12 in",
+        "8 in x 12 in",
+        "8 inch repair clamp",
+        "AWWA C230",
+        "Emergency repair approval",
+        "Repair",
+        "Romac",
+        "Stainless Steel",
+        "Stainless Steel Repair Clamp",
+        "full circle clamp",
+        "leak clamp"
+      ]
+    },
+    {
+      "id": "product:h-super-centurion-5",
+      "type": "product",
+      "title": "Super Centurion Fire Hydrant",
+      "path": "/products/h-super-centurion-5",
+      "keywords": [
+        "5-1/4 in valve",
+        "6 in MJ shoe",
+        "AWWA C502",
+        "Ductile Iron",
+        "Hydrants",
+        "Mueller",
+        "Municipal hydrant color standard",
+        "Super Centurion Fire Hydrant",
+        "fire hydrant",
+        "mueller hydrant",
+        "super centurion"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t-t1-7",
+      "type": "product",
+      "title": "Mechanical Joint Cross",
+      "path": "/products/tyler-union-t-t1-7",
+      "keywords": [
+        "24x6",
+        "2x10",
+        "Fittings",
+        "Mechanical Joint Cross",
+        "T-T1",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-flare-90-32",
+      "type": "product",
+      "title": "Mechanical Joint Bend",
+      "path": "/products/tyler-union-flare-90-32",
+      "keywords": [
+        "16x10",
+        "AWWA C110",
+        "FLARE-90",
+        "Fittings",
+        "Mechanical Joint Bend",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-g05-54",
+      "type": "product",
+      "title": "Valve Box",
+      "path": "/products/tyler-union-g05-54",
+      "keywords": [
+        "4x 4",
+        "G05",
+        "Tyler Union",
+        "Valve Box",
+        "Valves"
+      ]
+    },
+    {
+      "id": "product:tyler-union-l-l1-78",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-l-l1-78",
+      "keywords": [
+        "L-L1",
+        "Mechanical Joint Sleeve",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-dr-41-81",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-dr-41-81",
+      "keywords": [
+        "DR-41",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-gland-k1-92",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-gland-k1-92",
+      "keywords": [
+        "Fittings",
+        "GLAND-K1",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-b16-1-94",
+      "type": "product",
+      "title": "Mechanical Joint Sleeve",
+      "path": "/products/tyler-union-b16-1-94",
+      "keywords": [
+        "ANSI B16",
+        "ASTM A242",
+        "ASTM A536",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C153",
+        "AWWA C900",
+        "B16.1",
+        "Ductile Iron",
+        "Fittings",
+        "Mechanical Joint Sleeve",
+        "Tyler Union",
+        "ductile Mechanical Joint Sleeve"
+      ]
+    },
+    {
+      "id": "product:tyler-union-h20-105",
+      "type": "product",
+      "title": "Valve Box",
+      "path": "/products/tyler-union-h20-105",
+      "keywords": [
+        "AWWA M44",
+        "H20",
+        "Tyler Union",
+        "Valve Box",
+        "Valves"
+      ]
+    },
+    {
+      "id": "product:tyler-union-o-16-47",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-o-16-47",
+      "keywords": [
+        "Ductile Iron",
+        "Fittings",
+        "O-16",
+        "Pipe",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-bio4-2",
+      "type": "product",
+      "title": "Fire Hydrant",
+      "path": "/products/tyler-union-bio4-2",
+      "keywords": [
+        "AWWA C110",
+        "Ansi/Awwa C110 Class 125 Flange Fittings ...................Cccceceeecee",
+        "BIO4",
+        "Bends Oie Titers 298! Tocs Oo Er Tr Etree Bio4 Reducets 0... Ec Ce Eee E",
+        "Fire Hydrant",
+        "Fittings",
+        "Tocs Oo Er Tr Etree Bio4 Reducets 0... Ec Ce Eee Ee Creer Een E Ner N Ee",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-a21-11-3",
+      "type": "product",
+      "title": "1-1/4 x 8-1/2 C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+      "path": "/products/tyler-union-a21-11-3",
+      "keywords": [
+        "(Current Ansi/Awwa Revisions Apply) Mechanical Joint Water Main Fittings",
+        "1-1/4 x 8-1/2",
+        "1-1/4 x 8-1/2 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "1-1/4 x 8-1/2 C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+        "1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "1-1/4x8-1/2 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "1-1/4x8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "8 x 3",
+        "8 x 3 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "8 x 3 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "8x3 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "8x3 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "A21.11",
+        "A21.11 (Current Revision). Transition Gaskets Provided By Tyler And Test",
+        "ANSI 304",
+        "ANSI 316",
+        "ASTM A242",
+        "AWWA C111",
+        "AWWA C153",
+        "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+        "Ductile Iron",
+        "Fittings",
+        "Rubber A21.11 (Current Revision). Transition Gaskets Provided By Tyler And Test",
+        "Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "Stainless Steel Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+        "Tyler Union",
+        "ductile (Current Ansi/Awwa Revisions Apply) Mechanical Joint Water Main Fittings",
+        "ductile C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M"
+      ]
+    },
+    {
+      "id": "product:tyler-union-approved-c153-6",
+      "type": "product",
+      "title": "Mechanical Joint Bend",
+      "path": "/products/tyler-union-approved-c153-6",
+      "keywords": [
+        "APPROVED-C153",
+        "Ductile Iron",
+        "Fittings",
+        "Mechanical Joint Bend",
+        "Mechanical Joint Fittings | Adapters ~Q)Xx <'U> Approved C153 Ductile Ir",
+        "Mechanical Joint Sleeve",
+        "Mechanical Joint Tee",
+        "Reducer",
+        "Tyler Union",
+        "ductile Mechanical Joint Bend",
+        "ductile Mechanical Joint Fittings | Adapters ~Q)Xx <'U> Approved C153 Ductile Ir",
+        "ductile Mechanical Joint Sleeve",
+        "ductile Mechanical Joint Tee",
+        "ductile Reducer",
+        "ductile ~ Gx <Fu> Union-Tite Fittings | Tees Tyler Union Approved C153 Ductile I",
+        "~ Gx <Fu> Union-Tite Fittings | Tees Tyler Union Approved C153 Ductile I"
+      ]
+    },
+    {
+      "id": "product:tyler-union-h-j1-7",
+      "type": "product",
+      "title": "4x3 Mechanical Joint Tee",
+      "path": "/products/tyler-union-h-j1-7",
+      "keywords": [
+        "4 x 3 4x3 Mechanical Joint Cross",
+        "4 x 3 Mechanical Joint Cross",
+        "4x3",
+        "4x3 4x3 Mechanical Joint Cross",
+        "4x3 Mechanical Joint Cross",
+        "4x3 Mechanical Joint Tee",
+        "Fittings",
+        "H-J1",
+        "Mechanical Joint Cross",
+        "Mechanical Joint Tee",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-s27-12",
+      "type": "product",
+      "title": "Adapter Weights Include Swivel Glands. 6 0.37 6.00 12.00 36 35 3.50 37 1",
+      "path": "/products/tyler-union-s27-12",
+      "keywords": [
+        "Adapter Weights Include Swivel Glands. 6 0.37 6.00 12.00 36 35 3.50 37 1",
+        "Fittings",
+        "S27",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-approved-c110-17",
+      "type": "product",
+      "title": "Mechanical Joint Bend",
+      "path": "/products/tyler-union-approved-c110-17",
+      "keywords": [
+        "ANSI B16",
+        "APPROVED-C110",
+        "Approved C110 Ductile Iron Full Body Fittings (Current Ansi/Awwa Revisio",
+        "Approved C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied W",
+        "Approved C110 Ductile Iron Full Body Fittings Flanges Sizes Domestic Imp",
+        "Class 125 Flange Iron Fittings Gn <Fu> Approved C110 Ductile Iron Full B",
+        "Class 125 Flange Iron Fittings | Tap Locations ~ Gye <Fu> Approved C110",
+        "Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Approved C110 Ductile I",
+        "Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Nt) Tyler Valen Approve",
+        "Class 125 Flange Iron Fittings | Wyes ~Q)Xx <Fu> Qd Tye Uaten Approved C",
+        "Ductile Iron",
+        "Fittings",
+        "Mechanical Joint Bend",
+        "Mechanical Joint Cap",
+        "Mechanical Joint Sleeve",
+        "Mechanical Joint Tee",
+        "Reducer",
+        "Tyler Union",
+        "Tyler Union Approved C110 Ductile Iron Full Body Fittings A A Tees And C",
+        "Tyter Vater Approved C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y",
+        "ductile Approved C110 Ductile Iron Full Body Fittings (Current Ansi/Awwa Revisio",
+        "ductile Approved C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied W",
+        "ductile Approved C110 Ductile Iron Full Body Fittings Flanges Sizes Domestic Imp",
+        "ductile Class 125 Flange Iron Fittings Gn <Fu> Approved C110 Ductile Iron Full B",
+        "ductile Class 125 Flange Iron Fittings | Tap Locations ~ Gye <Fu> Approved C110",
+        "ductile Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Approved C110 Ductile I",
+        "ductile Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Nt) Tyler Valen Approve",
+        "ductile Class 125 Flange Iron Fittings | Wyes ~Q)Xx <Fu> Qd Tye Uaten Approved C",
+        "ductile Mechanical Joint Bend",
+        "ductile Mechanical Joint Cap",
+        "ductile Mechanical Joint Sleeve",
+        "ductile Mechanical Joint Tee",
+        "ductile Reducer",
+        "ductile Tyler Union Approved C110 Ductile Iron Full Body Fittings A A Tees And C",
+        "ductile Tyter Vater Approved C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y",
+        "ductile ~ Gx <Fm> Class 125 Flange Iron Fittings | Tees Tyter Vater Approved C11",
+        "~ Gx <Fm> Class 125 Flange Iron Fittings | Tees Tyter Vater Approved C11"
+      ]
+    },
+    {
+      "id": "product:tyler-union-p64-17",
+      "type": "product",
+      "title": "C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1",
+      "path": "/products/tyler-union-p64-17",
+      "keywords": [
+        "C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1",
+        "Ductile Iron",
+        "Fittings",
+        "P64",
+        "Tyler Union",
+        "ductile C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1"
+      ]
+    },
+    {
+      "id": "product:tyler-union-y-2m-18",
+      "type": "product",
+      "title": "Mechanical Joint Cross",
+      "path": "/products/tyler-union-y-2m-18",
+      "keywords": [
+        "Ductile Iron",
+        "Fittings",
+        "Mechanical Joint Cross",
+        "Tyler Union",
+        "Y-2M",
+        "ductile Mechanical Joint Cross"
+      ]
+    },
+    {
+      "id": "product:tyler-union-weights-c110-23",
+      "type": "product",
+      "title": "~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit",
+      "path": "/products/tyler-union-weights-c110-23",
+      "keywords": [
+        "Ductile Iron",
+        "Fittings",
+        "Neco Kits & Weights C110 Ductile Iron Full Body Fittings Es Ae) 2 Law A",
+        "Tyler Union",
+        "WEIGHTS-C110",
+        "ductile Neco Kits & Weights C110 Ductile Iron Full Body Fittings Es Ae) 2 Law A",
+        "ductile ~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit",
+        "~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit"
+      ]
+    },
+    {
+      "id": "product:tyler-union-wa-c153-a21-53-24",
+      "type": "product",
+      "title": "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+      "path": "/products/tyler-union-wa-c153-a21-53-24",
+      "keywords": [
+        "AWWA C104",
+        "AWWA C900",
+        "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+        "Ductile Iron",
+        "Fittings",
+        "Pipe",
+        "Tyler Union",
+        "WA-C153/A21.53",
+        "ductile C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-s-500-27",
+      "type": "product",
+      "title": "6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+      "path": "/products/tyler-union-s-500-27",
+      "keywords": [
+        "6 x 4 6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+        "6 x 4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+        "6x4",
+        "6x4 6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+        "6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+        "Fittings",
+        "S-500",
+        "Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-o51-29",
+      "type": "product",
+      "title": "16x10 Mechanical Joint Cap",
+      "path": "/products/tyler-union-o51-29",
+      "keywords": [
+        "16 x 10 16x10 Mechanical Joint Cap",
+        "16 x 10 Mechanical Joint Cap",
+        "16 x 6 16x10 Mechanical Joint Cap",
+        "16 x 6 Mechanical Joint Cap",
+        "16x10",
+        "16x10 16x10 Mechanical Joint Cap",
+        "16x10 Mechanical Joint Cap",
+        "16x6",
+        "16x6 16x10 Mechanical Joint Cap",
+        "16x6 Mechanical Joint Cap",
+        "Fittings",
+        "Mechanical Joint Cap",
+        "O51",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-p-90-33",
+      "type": "product",
+      "title": "Mechanical Joint Tee",
+      "path": "/products/tyler-union-p-90-33",
+      "keywords": [
+        "Fittings",
+        "Mechanical Joint Tee",
+        "P-90",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-q-14-39",
+      "type": "product",
+      "title": "Mechanical Joint Reducing Tee",
+      "path": "/products/tyler-union-q-14-39",
+      "keywords": [
+        "Fittings",
+        "Mechanical Joint Reducing Tee",
+        "Q-14",
+        "Steel",
+        "Steel Mechanical Joint Reducing Tee",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-mss-sp-45-40",
+      "type": "product",
+      "title": "C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S",
+      "path": "/products/tyler-union-mss-sp-45-40",
+      "keywords": [
+        "ANSI B16",
+        "C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S",
+        "Ductile Iron",
+        "Fittings",
+        "MSS-SP-45",
+        "Reducer",
+        "Tyler Union",
+        "ductile C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t-45-40",
+      "type": "product",
+      "title": "Mechanical Joint Bend",
+      "path": "/products/tyler-union-t-45-40",
+      "keywords": [
+        "Fittings",
+        "Mechanical Joint Bend",
+        "T-45",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-fittings-c110-41",
+      "type": "product",
+      "title": "Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur",
+      "path": "/products/tyler-union-fittings-c110-41",
+      "keywords": [
+        "Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur",
+        "Ductile Iron",
+        "FITTINGS-C110",
+        "Fittings",
+        "Tyler Union",
+        "ductile Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur"
+      ]
+    },
+    {
+      "id": "product:tyler-union-bends-c110-42",
+      "type": "product",
+      "title": "Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti",
+      "path": "/products/tyler-union-bends-c110-42",
+      "keywords": [
+        "BENDS-C110",
+        "Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti",
+        "Ductile Iron",
+        "Fittings",
+        "Tyler Union",
+        "ductile Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti"
+      ]
+    },
+    {
+      "id": "product:tyler-union-tees-c110-44",
+      "type": "product",
+      "title": "Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin",
+      "path": "/products/tyler-union-tees-c110-44",
+      "keywords": [
+        "Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin",
+        "Ductile Iron",
+        "Fittings",
+        "TEES-C110",
+        "Tyler Union",
+        "ductile Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin"
+      ]
+    },
+    {
+      "id": "product:tyler-union-reducers-c110-45",
+      "type": "product",
+      "title": "Reducer",
+      "path": "/products/tyler-union-reducers-c110-45",
+      "keywords": [
+        "Ductile Iron",
+        "Fittings",
+        "REDUCERS-C110",
+        "Reducer",
+        "Tyler Union",
+        "ductile Reducer"
+      ]
+    },
+    {
+      "id": "product:tyler-union-laterals-c110-46",
+      "type": "product",
+      "title": "Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full",
+      "path": "/products/tyler-union-laterals-c110-46",
+      "keywords": [
+        "Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full",
+        "Ductile Iron",
+        "Fittings",
+        "LATERALS-C110",
+        "Tyler Union",
+        "ductile Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full"
+      ]
+    },
+    {
+      "id": "product:tyler-union-upc-670610-54",
+      "type": "product",
+      "title": "Valve Box",
+      "path": "/products/tyler-union-upc-670610-54",
+      "keywords": [
+        "Tyler Union",
+        "UPC-670610",
+        "Valve Box",
+        "Valves"
+      ]
+    },
+    {
+      "id": "product:tyler-union-j-g05-54",
+      "type": "product",
+      "title": "Valve Box",
+      "path": "/products/tyler-union-j-g05-54",
+      "keywords": [
+        "J-G05",
+        "Tyler Union",
+        "Valve Box",
+        "Valves"
+      ]
+    },
+    {
+      "id": "product:tyler-union-submittal-100-56",
+      "type": "product",
+      "title": "Domestic Product Submittal 100% Domestic Domestic Gland With Import Comp",
+      "path": "/products/tyler-union-submittal-100-56",
+      "keywords": [
+        "Domestic Product Submittal 100% Domestic Domestic Gland With Import Comp",
+        "Fittings",
+        "SUBMITTAL-100",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-iso-2531-56",
+      "type": "product",
+      "title": "51 in Pipe",
+      "path": "/products/tyler-union-iso-2531-56",
+      "keywords": [
+        "51 in",
+        "51 in 51 in Pipe",
+        "51 in Pipe",
+        "51 inch 51 in Pipe",
+        "51 inch Pipe",
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C151",
+        "AWWA C153",
+        "Ductile Iron",
+        "Fittings",
+        "ISO-2531",
+        "Pipe",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-iso-9001-2015-56",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-iso-9001-2015-56",
+      "keywords": [
+        "ASTM 02241",
+        "AWWA C111",
+        "AWWA C900",
+        "Cast Iron",
+        "Cast Iron Pipe",
+        "E =T-Bolts/Nut Are Produced From High-Strength, Low-Alloy Steel Per Ansi",
+        "Fittings",
+        "ISO-9001-2015",
+        "PVC Pipe",
+        "Pipe",
+        "Steel E =T-Bolts/Nut Are Produced From High-Strength, Low-Alloy Steel Per Ansi",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-j-k2-57",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-j-k2-57",
+      "keywords": [
+        "Ductile Iron",
+        "J-K2",
+        "PVC Pipe",
+        "Pipe",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-1000-57",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-1000-57",
+      "keywords": [
+        "Ductile Iron",
+        "Fittings",
+        "Pipe",
+        "SERIES-1000",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t5080-57",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-t5080-57",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "T5080",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-1000s-62",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-1000s-62",
+      "keywords": [
+        "Ductile Iron",
+        "Pipe",
+        "SERIES-1000S",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t5090-63",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-t5090-63",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "T5090",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t3850-63",
+      "type": "product",
+      "title": "495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+      "path": "/products/tyler-union-t3850-63",
+      "keywords": [
+        "12 495956 P 8 Tax Tos Taos T3850 13.20 **Additional Series 2000S Split T",
+        "495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+        "ASTM D2241",
+        "AWWA C900",
+        "Fittings",
+        "PVC",
+        "PVC 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additional Series 2000S Split T",
+        "PVC 495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+        "T3850",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-dr14-63",
+      "type": "product",
+      "title": "**Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+      "path": "/products/tyler-union-dr14-63",
+      "keywords": [
+        "**Additional Series 2000S Split Tlp-Pvc Mj Tufgrip* Restraint Ratings Aw",
+        "**Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+        "ASTM 02774",
+        "ASTM D2241",
+        "AWWA C600",
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909",
+        "DR14",
+        "Fittings",
+        "HDPE Pipe",
+        "PVC",
+        "PVC **Additional Series 2000S Split Tlp-Pvc Mj Tufgrip* Restraint Ratings Aw",
+        "PVC **Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-step6-64",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-step6-64",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "STEP6",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-pvc0-d2241-65",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-pvc0-d2241-65",
+      "keywords": [
+        "PVC",
+        "PVC Pipe",
+        "PVC0/D2241",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-2000-66",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-2000-66",
+      "keywords": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "Fittings",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "SERIES-2000",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-r14-66",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-r14-66",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "R14",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-dri4-67",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-dri4-67",
+      "keywords": [
+        "**Additional Series 2000 Tlp-Tuf Grip* Restraint Ratings Awwa C900 Awwa",
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "DRI4",
+        "Fittings",
+        "HDPE **Additional Series 2000 Tlp-Tuf Grip* Restraint Ratings Awwa C900 Awwa",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-2000s-72",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-2000s-72",
+      "keywords": [
+        "Fittings",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "SERIES-2000S",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-wa-t7900-72",
+      "type": "product",
+      "title": "2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+      "path": "/products/tyler-union-wa-t7900-72",
+      "keywords": [
+        "2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+        "ASTM D2241",
+        "AWWA C900",
+        "Fittings",
+        "PVC",
+        "PVC 2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+        "Tyler Union",
+        "WA-T7900"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-1500-75",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-1500-75",
+      "keywords": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "AWWA C909",
+        "HDPE Pipe",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "SERIES-1500",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-tt-850-75",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-tt-850-75",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "TT-850",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-a2151-76",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-a2151-76",
+      "keywords": [
+        "A2151",
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "AWWA C909",
+        "HDPE",
+        "HDPE Pipe",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-4000-77",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-4000-77",
+      "keywords": [
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909",
+        "HDPE Pipe",
+        "PVC",
+        "PVC Pipe",
+        "Pipe",
+        "SERIES-4000",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t-95-78",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-t-95-78",
+      "keywords": [
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909",
+        "Fittings",
+        "HDPE",
+        "HDPE Pipe",
+        "Pipe",
+        "T-95",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-3000pp-80",
+      "type": "product",
+      "title": "Repair Clamp",
+      "path": "/products/tyler-union-series-3000pp-80",
+      "keywords": [
+        "Fittings",
+        "PVC",
+        "PVC Repair Clamp",
+        "Repair Clamp",
+        "SERIES-3000PP",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-r18-82",
+      "type": "product",
+      "title": "Repair Clamp",
+      "path": "/products/tyler-union-r18-82",
+      "keywords": [
+        "ASTM 02774",
+        "AWWA C111",
+        "AWWA C600",
+        "Fittings",
+        "Pipe",
+        "R18",
+        "Repair Clamp",
+        "Steel",
+        "Steel Repair Clamp",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-dr25-82",
+      "type": "product",
+      "title": "Repair Clamp",
+      "path": "/products/tyler-union-dr25-82",
+      "keywords": [
+        "ASTM 02774",
+        "AWWA C600",
+        "DR25",
+        "Meters",
+        "Repair Clamp",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-3000mj-83",
+      "type": "product",
+      "title": "Figure 1 Figure 2 Figure 3 Figure 4 Figure 5 It It Installation Instruct",
+      "path": "/products/tyler-union-series-3000mj-83",
+      "keywords": [
+        "AWWA C600",
+        "Figure 1 Figure 2 Figure 3 Figure 4 Figure 5 It It Installation Instruct",
+        "Figure 1 Figure 2 Figure 3 Figure 4 It It Installation Instructions For",
+        "Fittings",
+        "Installation Instructions For Sizes 14\"-36\" Series 3000Mj 1. Assemble Th",
+        "Installation Instructions For Sizes 4\"-12\" Series 3000Mj 1. Assemble The",
+        "It It Installation Instructions For Sizes 14\"-36\" Series 3000Mj 1. Assem",
+        "It It Installation Instructions For Sizes 4\"-12\" Series 3000Mj 1. Assemb",
+        "SERIES-3000MJ",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-call-14-74-84",
+      "type": "product",
+      "title": "4X5 Pipe",
+      "path": "/products/tyler-union-call-14-74-84",
+      "keywords": [
+        "4X5",
+        "4X5 4X5 Pipe",
+        "4X5 Pipe",
+        "4X7",
+        "4X7 4X5 Pipe",
+        "4X7 Pipe",
+        "58 x 3 4X5 Pipe",
+        "58 x 3 Pipe",
+        "58x3",
+        "58x3 4X5 Pipe",
+        "58x3 Pipe",
+        "CALL-14.74",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-series-3000p0-85",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-series-3000p0-85",
+      "keywords": [
+        "AWWA C600",
+        "Fittings",
+        "Pipe",
+        "Repair Clamp",
+        "SERIES-3000P0",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-c27-86",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-c27-86",
+      "keywords": [
+        "C27",
+        "Fittings",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-a21-10-92",
+      "type": "product",
+      "title": "Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar",
+      "path": "/products/tyler-union-a21-10-92",
+      "keywords": [
+        "A21.10",
+        "ASTM A536",
+        "Ductile Iron",
+        "Fittings",
+        "Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar",
+        "Tyler Union",
+        "ductile Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar"
+      ]
+    },
+    {
+      "id": "product:tyler-union-nfpa-13-24-92",
+      "type": "product",
+      "title": "Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+      "path": "/products/tyler-union-nfpa-13-24-92",
+      "keywords": [
+        "28U - Ansi/Awwa C110/A21.10 C110 Flange Revised 2/2025 (Current Revision",
+        "ASME B16",
+        "ASTM A536",
+        "AWWA C110",
+        "AWWA C115",
+        "Ductile Iron",
+        "Fittings",
+        "NFPA-13/24",
+        "Revised 02/2025 (Current Revisions For The Noted Standards Apply) Standa",
+        "Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+        "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, 3 Deg -12\" Ul",
+        "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/Awwa C115",
+        "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1. Material: Cast",
+        "Tyler Union",
+        "_ Sizes: Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/",
+        "ductile 28U - Ansi/Awwa C110/A21.10 C110 Flange Revised 2/2025 (Current Revision",
+        "ductile Revised 02/2025 (Current Revisions For The Noted Standards Apply) Standa",
+        "ductile Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+        "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, 3 Deg -12\" Ul",
+        "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/Awwa C115",
+        "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1. Material: Cast",
+        "ductile _ Sizes: Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/"
+      ]
+    },
+    {
+      "id": "product:tyler-union-mh16439-92",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-mh16439-92",
+      "keywords": [
+        "ASTM A536",
+        "ASTM D2000",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C153",
+        "Annular Ring Flange Gasket, 2'-24\" Flanged Fittings Can Be Rated At 350",
+        "Deflection: Deflection Is Not Recommended. Gaskets: Sbr Mechanical Joint",
+        "Fittings",
+        "Gaskets: Sbr Mechanical Joint And Split Gaskets Are Per Astm D2000 - Aa",
+        "MH16439",
+        "NSF372",
+        "Pipe",
+        "Rubber",
+        "Rubber Pipe",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-nfpa13-24-93",
+      "type": "product",
+      "title": "Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+      "path": "/products/tyler-union-nfpa13-24-93",
+      "keywords": [
+        "ASTM A536",
+        "AWWA C153",
+        "Ductile Iron",
+        "Fittings",
+        "NFPA13/24",
+        "Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+        "Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed & Approve",
+        "Standards: Ansi/Awwa C153/A21.53, Nfpa13/24, 3 Deg -16\" Ul And 3 Deg -10",
+        "Tyler Union",
+        "ductile Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+        "ductile Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed & Approve",
+        "ductile Standards: Ansi/Awwa C153/A21.53, Nfpa13/24, 3 Deg -16\" Ul And 3 Deg -10"
+      ]
+    },
+    {
+      "id": "product:tyler-union-and-c900-94",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-and-c900-94",
+      "keywords": [
+        "AND-C900",
+        "AWWA C900",
+        "Ductile Iron",
+        "Fittings",
+        "Pipe",
+        "Tyler Union",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-sp-60-94",
+      "type": "product",
+      "title": "Mechanical Joint Sleeve",
+      "path": "/products/tyler-union-sp-60-94",
+      "keywords": [
+        "ASTM A536",
+        "Ductile Iron",
+        "Fittings",
+        "Mechanical Joint Sleeve",
+        "SP-60",
+        "Tyler Union",
+        "ductile Mechanical Joint Sleeve"
+      ]
+    },
+    {
+      "id": "product:tyler-union-a21-4-94",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-a21-4-94",
+      "keywords": [
+        "A21.4",
+        "ANSI B16",
+        "AWWA C153",
+        "Fittings",
+        "NSF372",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-a21-53-95",
+      "type": "product",
+      "title": "_ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed",
+      "path": "/products/tyler-union-a21-53-95",
+      "keywords": [
+        "A21.53",
+        "ASTM A536",
+        "Ductile Iron",
+        "Fittings",
+        "Tyler Union",
+        "_ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed",
+        "ductile _ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed"
+      ]
+    },
+    {
+      "id": "product:tyler-union-n140-1211-96",
+      "type": "product",
+      "title": "Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+      "path": "/products/tyler-union-n140-1211-96",
+      "keywords": [
+        "ASTM A536",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "Coating: Tnemec Pota Pox N140-1211. Ansi/Awwa C110/A21.10 And Ansi/Awwa",
+        "Deflection: Deflection Is Not Recommended For Flange Joint Due To The Ri",
+        "Ductile Iron",
+        "Fittings",
+        "Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+        "N140-1211",
+        "NSF372",
+        "Nsf-61 & Nsf372: Meets All Requirements, Including Annex G, Tyler Union'",
+        "Pipe",
+        "Pressure Rating: Flanged Fittings *2\"-48\" Rated At 250 Psi. 54 Deg -64\"",
+        "Steel Coating: Tnemec Pota Pox N140-1211. Ansi/Awwa C110/A21.10 And Ansi/Awwa",
+        "Steel Nsf-61 & Nsf372: Meets All Requirements, Including Annex G, Tyler Union'",
+        "Tyler Union",
+        "ductile Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+        "ductile Pipe"
+      ]
+    },
+    {
+      "id": "product:tyler-union-t6500-96",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-t6500-96",
+      "keywords": [
+        "Fittings",
+        "Pipe",
+        "T6500",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-mj-80-90-97",
+      "type": "product",
+      "title": "Flange Adapter",
+      "path": "/products/tyler-union-mj-80-90-97",
+      "keywords": [
+        "Fittings",
+        "Flange Adapter",
+        "MJ-80-90",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-o72-98",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-o72-98",
+      "keywords": [
+        "Meters",
+        "O72",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-x-45-100",
+      "type": "product",
+      "title": "Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+      "path": "/products/tyler-union-x-45-100",
+      "keywords": [
+        "ASTM A242",
+        "AWWA C111",
+        "Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+        "Fittings",
+        "Steel",
+        "Steel Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+        "Tyler Union",
+        "X-45"
+      ]
+    },
+    {
+      "id": "product:tyler-union-unc2a-100",
+      "type": "product",
+      "title": "5. If Threads Are Rolled, The Body Diameter May Be Reduced To The Approx",
+      "path": "/products/tyler-union-unc2a-100",
+      "keywords": [
+        "5. If Threads Are Rolled, The Body Diameter May Be Reduced To The Approx",
+        "Fittings",
+        "Tyler Union",
+        "UNC2A"
+      ]
+    },
+    {
+      "id": "product:tyler-union-c111-a21-11-12-102",
+      "type": "product",
+      "title": "Mechanical Joint Sleeve",
+      "path": "/products/tyler-union-c111-a21-11-12-102",
+      "keywords": [
+        "AWWA C111",
+        "C111/A21.11-12",
+        "Fittings",
+        "Mechanical Joint Sleeve",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "product:tyler-union-f-28-102",
+      "type": "product",
+      "title": "Pipe",
+      "path": "/products/tyler-union-f-28-102",
+      "keywords": [
+        "F-28",
+        "Pipe",
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "manufacturer:ads",
+      "type": "manufacturer",
+      "title": "ADS",
+      "path": "/manufacturers/ads",
+      "keywords": [
+        "ADS"
+      ]
+    },
+    {
+      "id": "manufacturer:mueller",
+      "type": "manufacturer",
+      "title": "Mueller",
+      "path": "/manufacturers/mueller",
+      "keywords": [
+        "Mueller"
+      ]
+    },
+    {
+      "id": "manufacturer:ford-meter-box",
+      "type": "manufacturer",
+      "title": "Ford Meter Box",
+      "path": "/manufacturers/ford-meter-box",
+      "keywords": [
+        "Ford Meter Box"
+      ]
+    },
+    {
+      "id": "manufacturer:tyler-union",
+      "type": "manufacturer",
+      "title": "Tyler Union",
+      "path": "/manufacturers/tyler-union",
+      "keywords": [
+        "Tyler Union"
+      ]
+    },
+    {
+      "id": "manufacturer:romac",
+      "type": "manufacturer",
+      "title": "Romac",
+      "path": "/manufacturers/romac",
+      "keywords": [
+        "Romac"
+      ]
+    },
+    {
+      "id": "manufacturer:jm-eagle",
+      "type": "manufacturer",
+      "title": "JM Eagle",
+      "path": "/manufacturers/jm-eagle",
+      "keywords": [
+        "JM Eagle"
+      ]
+    },
+    {
+      "id": "manufacturer:ebaa",
+      "type": "manufacturer",
+      "title": "EBAA",
+      "path": "/manufacturers/ebaa",
+      "keywords": [
+        "EBAA"
+      ]
+    },
+    {
+      "id": "manufacturer:sigma",
+      "type": "manufacturer",
+      "title": "Sigma",
+      "path": "/manufacturers/sigma",
+      "keywords": [
+        "Sigma"
+      ]
+    },
+    {
+      "id": "manufacturer:star-pipe",
+      "type": "manufacturer",
+      "title": "Star Pipe",
+      "path": "/manufacturers/star-pipe",
+      "keywords": [
+        "Star Pipe"
+      ]
+    },
+    {
+      "id": "manufacturer:us-pipe",
+      "type": "manufacturer",
+      "title": "US Pipe",
+      "path": "/manufacturers/us-pipe",
+      "keywords": [
+        "US Pipe"
+      ]
+    },
+    {
+      "id": "manufacturer:american-flow-control",
+      "type": "manufacturer",
+      "title": "American Flow Control",
+      "path": "/manufacturers/american-flow-control",
+      "keywords": [
+        "American Flow Control"
+      ]
+    },
+    {
+      "id": "manufacturer:kennedy",
+      "type": "manufacturer",
+      "title": "Kennedy",
+      "path": "/manufacturers/kennedy",
+      "keywords": [
+        "Kennedy"
+      ]
+    },
+    {
+      "id": "manufacturer:clow",
+      "type": "manufacturer",
+      "title": "Clow",
+      "path": "/manufacturers/clow",
+      "keywords": [
+        "Clow"
+      ]
+    },
+    {
+      "id": "manufacturer:avk",
+      "type": "manufacturer",
+      "title": "AVK",
+      "path": "/manufacturers/avk",
+      "keywords": [
+        "AVK"
+      ]
+    },
+    {
+      "id": "manufacturer:smith-blair",
+      "type": "manufacturer",
+      "title": "Smith Blair",
+      "path": "/manufacturers/smith-blair",
+      "keywords": [
+        "Smith Blair"
+      ]
+    },
+    {
+      "id": "catalog:mueller-waterworks-2026",
+      "type": "catalog",
+      "title": "Mueller Waterworks Catalog",
+      "path": "/catalogs/mueller-waterworks-2026",
+      "keywords": [
+        "Mueller",
+        "Mueller Waterworks Catalog"
+      ]
+    },
+    {
+      "id": "catalog:ads-stormwater-2026",
+      "type": "catalog",
+      "title": "ADS Stormwater Management Catalog",
+      "path": "/catalogs/ads-stormwater-2026",
+      "keywords": [
+        "ADS",
+        "ADS Stormwater Management Catalog"
+      ]
+    },
+    {
+      "id": "catalog:tyler-union-compact-fittings-2026",
+      "type": "catalog",
+      "title": "Tyler Union Compact Fittings Catalog",
+      "path": "/catalogs/tyler-union-compact-fittings-2026",
+      "keywords": [
+        "Tyler Union",
+        "Tyler Union Compact Fittings Catalog"
+      ]
+    },
+    {
+      "id": "catalog:romac-repair-products-2026",
+      "type": "catalog",
+      "title": "Romac Repair Products Catalog",
+      "path": "/catalogs/romac-repair-products-2026",
+      "keywords": [
+        "Romac",
+        "Romac Repair Products Catalog"
+      ]
+    },
+    {
+      "id": "catalog:jm-eagle-pressure-pipe-2026",
+      "type": "catalog",
+      "title": "JM Eagle Pressure Pipe Catalog",
+      "path": "/catalogs/jm-eagle-pressure-pipe-2026",
+      "keywords": [
+        "JM Eagle",
+        "JM Eagle Pressure Pipe Catalog"
+      ]
+    },
+    {
+      "id": "catalog:tyler-union-tyler-union-waterworks-catalog-2",
+      "type": "catalog",
+      "title": "tyler-union-waterworks-catalog-2",
+      "path": "/catalogs/tyler-union-tyler-union-waterworks-catalog-2",
+      "keywords": [
+        "Tyler Union",
+        "tyler-union-waterworks-catalog-2"
+      ]
+    }
+  ]
+}

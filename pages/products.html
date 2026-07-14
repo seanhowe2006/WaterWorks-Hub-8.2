@@ -1,0 +1,31 @@
+<section class="products-page page-section" data-page="products">
+  <div class="page-title-row">
+    <div>
+      <span class="eyebrow">Catalog Intelligence</span>
+      <h1>Products</h1>
+      <p>Search, filter, compare, favorite, and open professional waterworks product records.</p>
+    </div>
+    <div class="title-actions">
+      <button class="secondary-button" data-action="compare-selected"><span data-icon="columns-3"></span> Compare</button>
+      <button class="primary-button" data-action="simulate-add-product"><span data-icon="plus"></span> Add Product</button>
+    </div>
+  </div>
+  <section class="catalog-search glass-panel">
+    <form class="catalog-search__bar" data-products-search-form>
+      <span data-icon="search"></span>
+      <input id="productsSearchInput" type="search" placeholder="Search by product, manufacturer, part number, size, material, standard..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div id="productFilterStrip" class="filter-strip"></div>
+    <div id="advancedFilters" class="advanced-filters"></div>
+  </section>
+  <section class="catalog-body">
+    <aside class="catalog-summary glass-panel">
+      <div class="card-heading compact"><span><small>Results</small><strong id="resultsCount">0 products</strong></span></div>
+      <div class="summary-chart"><span></span><span></span><span></span><span></span><span></span></div>
+      <div id="catalogSummary" class="summary-list"></div>
+      <div id="compareTray" class="compare-tray"></div>
+    </aside>
+    <div id="productResults" class="product-results"></div>
+  </section>
+</section>

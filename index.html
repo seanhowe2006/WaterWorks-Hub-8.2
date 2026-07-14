@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WaterWorks Hub Alpha is an enterprise knowledge, search, catalog import, product intelligence, and workflow platform for waterworks distributors, contractors, engineers, municipalities, manufacturers, and utility teams.">
+  <title>WaterWorks Hub Alpha 0.8</title>
+  <link rel="stylesheet" href="css/style.css?v=alpha-0.8">
+</head>
+<body>
+  <div class="app-shell" data-sidebar-state="expanded">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand-row">
+        <a class="brand" href="#/dashboard" aria-label="WaterWorks Hub Workspace">
+          <span class="brand__mark"><img src="assets/images/logos/waterworks-hub.svg" alt="" aria-hidden="true"></span>
+          <span class="brand__text">
+            <strong>WaterWorks Hub</strong>
+            <small>Workspace</small>
+          </span>
+        </a>
+        <button class="icon-button sidebar-toggle" type="button" data-action="toggle-sidebar" aria-label="Collapse sidebar" title="Collapse sidebar">
+          <span data-icon="panel-left"></span>
+        </button>
+      </div>
+
+      <button class="workspace-switcher" type="button" data-action="workspace-menu">
+        <span class="workspace-switcher__icon" data-icon="building-2"></span>
+        <span class="workspace-switcher__copy">
+          <strong>Acme Construction Co.</strong>
+          <small>Enterprise workspace</small>
+        </span>
+        <span data-icon="chevron-down"></span>
+      </button>
+
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+
+      <div class="sidebar-footer">
+        <button class="profile-card" type="button" data-action="profile-menu">
+          <span class="avatar">S</span>
+          <span class="profile-card__copy">
+            <strong>Sean</strong>
+            <small>Administrator</small>
+          </span>
+          <span data-icon="chevron-down"></span>
+        </button>
+        <button class="workspace-settings-link" type="button" data-route="/settings">
+          <span data-icon="briefcase"></span>
+          <span>Workspace Settings</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="mobile-scrim" data-action="close-sidebar"></div>
+
+    <main class="main-shell">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" type="button" data-action="open-sidebar" aria-label="Open navigation" title="Open navigation">
+          <span data-icon="menu"></span>
+        </button>
+
+        <button class="command-trigger" type="button" data-action="open-command-palette">
+          <span data-icon="search"></span>
+          <span>Search products, catalogs, documents, projects, commands...</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <div class="topbar-actions">
+          <button class="topbar-link" type="button" data-action="show-help"><span data-icon="circle-help"></span><span>Help</span></button>
+          <button class="icon-button" type="button" data-action="show-notifications" aria-label="Notifications" title="Notifications">
+            <span data-icon="bell"></span>
+            <span class="notification-badge" id="notificationBadge">4</span>
+          </button>
+          <button class="icon-button" type="button" data-action="toggle-theme" aria-label="Appearance" title="Appearance">
+            <span data-icon="sun"></span>
+          </button>
+          <button class="profile-button" type="button" data-action="profile-menu" aria-label="Profile">
+            <span class="avatar">S</span>
+          </button>
+        </div>
+      </header>
+
+      <section id="app" class="page-host" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <section class="command-palette" id="commandPalette" aria-modal="true" role="dialog" aria-label="Command palette" hidden>
+    <div class="command-palette__backdrop" data-action="close-command-palette"></div>
+    <div class="command-palette__panel glass-panel">
+      <div class="command-search">
+        <span data-icon="search"></span>
+        <input id="commandInput" type="search" placeholder="Search pages, products, projects, standards, commands..." autocomplete="off">
+        <kbd>Esc</kbd>
+      </div>
+      <div class="command-results" id="commandResults"></div>
+    </div>
+  </section>
+
+  <section class="notification-center glass-panel" id="notificationCenter" aria-label="Notification center" hidden>
+    <header>
+      <div>
+        <span class="eyebrow">Notifications</span>
+        <h2>Recent Activity</h2>
+      </div>
+      <button class="secondary-button" type="button" data-action="notifications-read"><span data-icon="check-circle"></span> Mark read</button>
+    </header>
+    <div id="notificationList" class="notification-list"></div>
+  </section>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="js/products.js?v=alpha-0.8"></script>
+  <script src="js/utils.js?v=alpha-0.8"></script>
+  <script src="js/models/knowledge-models.js?v=alpha-0.8"></script>
+  <script src="js/services/knowledge-service.js?v=alpha-0.8"></script>
+  <script src="js/services/knowledge-center-service.js?v=alpha-0.8"></script>
+  <script src="js/search.js?v=alpha-0.8"></script>
+  <script src="js/services/catalog-service.js?v=alpha-0.8"></script>
+  <script src="js/services/manufacturer-service.js?v=alpha-0.8"></script>
+  <script src="js/services/search-service.js?v=alpha-0.8"></script>
+  <script src="js/services/cross-reference-service.js?v=alpha-0.8"></script>
+  <script src="js/services/supplier-service.js?v=alpha-0.8"></script>
+  <script src="js/services/municipal-service.js?v=alpha-0.8"></script>
+  <script src="js/services/notification-service.js?v=alpha-0.8"></script>
+  <script src="js/services/theme-service.js?v=alpha-0.8"></script>
+  <script src="js/services/import-service.js?v=alpha-0.8"></script>
+  <script src="js/services/future-services.js?v=alpha-0.8"></script>
+  <script src="js/ai.js?v=alpha-0.8"></script>
+  <script src="js/services/brain-service.js?v=alpha-0.8"></script>
+  <script src="js/ui.js?v=alpha-0.8"></script>
+  <script src="js/router.js?v=alpha-0.8"></script>
+  <script src="js/script.js?v=alpha-0.8"></script>
+</body>
+</html>

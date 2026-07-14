@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Hydrant product">
+  <rect width="640" height="420" rx="44" fill="#f3f8ff"/>
+  <rect x="260" y="138" width="120" height="165" rx="32" fill="#0b63f6"/>
+  <circle cx="320" cy="124" r="54" fill="#197cff"/>
+  <path d="M205 205h230" stroke="#082a62" stroke-width="42" stroke-linecap="round"/>
+  <path d="M256 305h128" stroke="#082a62" stroke-width="38" stroke-linecap="round"/>
+  <text x="320" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0a2452">Hydrants</text>
+</svg>

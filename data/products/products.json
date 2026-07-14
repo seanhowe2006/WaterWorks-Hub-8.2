@@ -1,0 +1,4541 @@
+{
+  "schema": "waterworks.products.v1",
+  "updatedAt": "2026-07-14T16:19:11.027298+00:00",
+  "records": [
+    {
+      "id": "f-mj-tee-08x06",
+      "name": "Mechanical Joint Reducing Tee",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Compact ductile iron MJ reducing tee with cement lining for water main branch assemblies.",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint",
+      "material": "Ductile Iron",
+      "pressureRating": "350 psi",
+      "availableSizes": [
+        "8 in x 6 in",
+        "10 in x 6 in",
+        "12 in x 8 in"
+      ],
+      "weight": "96 lb",
+      "downloads": [
+        "Submittal PDF",
+        "AWWA C153 specification sheet",
+        "MJ accessory installation guide"
+      ],
+      "image": "generated://product-art/fittings",
+      "catalogId": "tyler-union-compact-fittings-2026",
+      "catalog": "Tyler Union Compact Fittings Catalog",
+      "catalogPage": 42,
+      "relatedProducts": [
+        "f-mj-tee-08",
+        "f-mj-bend-08-90",
+        "c-sleeve-08"
+      ],
+      "compatibleProducts": [
+        "v-gate-rw-08",
+        "restraint-megalug-08",
+        "p-dip-350-08"
+      ],
+      "crossReferences": [
+        "sigma-mj-tee-08x06",
+        "star-pipe-mj-tee-08x06"
+      ],
+      "futureMunicipalStandards": [
+        "Lehi City Water Standard 4.02",
+        "Denver Water Approved Products"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "8x6 mj tee",
+          "mechanical joint tee",
+          "hydrant branch tee"
+        ],
+        "intentTags": [
+          "build material list",
+          "find fittings",
+          "hydrant assembly"
+        ],
+        "confidence": 0.94
+      }
+    },
+    {
+      "id": "v-gate-rw-08",
+      "name": "Resilient Wedge Gate Valve",
+      "manufacturerId": "kennedy",
+      "manufacturer": "Kennedy",
+      "description": "Ductile iron resilient wedge gate valve for buried potable water service.",
+      "category": "Valves",
+      "subcategory": "Gate Valves",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [
+        "6 in",
+        "8 in",
+        "10 in",
+        "12 in"
+      ],
+      "weight": "268 lb",
+      "downloads": [
+        "Submittal PDF",
+        "AWWA C509 valve sheet",
+        "Operation and maintenance manual"
+      ],
+      "image": "generated://product-art/valves",
+      "catalogId": "kennedy-valve-waterworks-2026",
+      "catalog": "Kennedy Valve Waterworks Catalog",
+      "catalogPage": 88,
+      "relatedProducts": [
+        "v-gate-rw-06",
+        "valve-box-562s",
+        "restraint-megalug-08"
+      ],
+      "compatibleProducts": [
+        "f-mj-tee-08",
+        "f-mj-bend-08-90",
+        "p-dip-350-08"
+      ],
+      "crossReferences": [
+        "mueller-a2360-08",
+        "clow-f6100-08",
+        "avk-series-45-08"
+      ],
+      "futureMunicipalStandards": [
+        "AWWA C509",
+        "AWWA C550",
+        "NSF 61"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "8 inch gate valve",
+          "rwgv",
+          "mj gate valve"
+        ],
+        "intentTags": [
+          "compare valves",
+          "valve assembly",
+          "approved product"
+        ],
+        "confidence": 0.96
+      }
+    },
+    {
+      "id": "storm-ads-n12-18",
+      "name": "N-12 HDPE Storm Pipe",
+      "manufacturerId": "ads",
+      "manufacturer": "ADS",
+      "description": "Dual-wall corrugated HDPE storm drainage pipe with smooth interior and soil-tight joint.",
+      "category": "Storm",
+      "subcategory": "Storm Drain",
+      "material": "HDPE",
+      "pressureRating": "Non-pressure",
+      "availableSizes": [
+        "12 in",
+        "15 in",
+        "18 in",
+        "24 in",
+        "30 in"
+      ],
+      "weight": "8.6 lb/ft",
+      "downloads": [
+        "ADS drainage handbook",
+        "N-12 installation guide",
+        "AASHTO M294 sheet"
+      ],
+      "image": "generated://product-art/storm",
+      "catalogId": "ads-stormwater-2026",
+      "catalog": "ADS Stormwater Management Catalog",
+      "catalogPage": 27,
+      "relatedProducts": [
+        "storm-catch-basin-24",
+        "sewer-sdr35-08"
+      ],
+      "compatibleProducts": [
+        "storm-catch-basin-24"
+      ],
+      "crossReferences": [
+        "contech-corrugated-hdpe-18",
+        "princo-storm-pipe-18"
+      ],
+      "futureMunicipalStandards": [
+        "AASHTO M294",
+        "ASTM F2306",
+        "Local stormwater detail"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "ads n12",
+          "18 inch storm pipe",
+          "corrugated hdpe"
+        ],
+        "intentTags": [
+          "show catalog",
+          "storm drainage",
+          "find pipe"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "p-c900-08",
+      "name": "C900 PVC Pressure Pipe",
+      "manufacturerId": "jm-eagle",
+      "manufacturer": "JM Eagle",
+      "description": "Gasketed blue C900 PVC pressure pipe for municipal water main extensions.",
+      "category": "Pipe",
+      "subcategory": "PVC Pipe",
+      "material": "PVC",
+      "pressureRating": "235 psi",
+      "availableSizes": [
+        "6 in",
+        "8 in",
+        "10 in",
+        "12 in"
+      ],
+      "weight": "8.1 lb/ft",
+      "downloads": [
+        "C900 submittal",
+        "Installation guide",
+        "NSF listing"
+      ],
+      "image": "generated://product-art/pipe",
+      "catalogId": "jm-eagle-pressure-pipe-2026",
+      "catalog": "JM Eagle Pressure Pipe Catalog",
+      "catalogPage": 18,
+      "relatedProducts": [
+        "p-c900-06",
+        "tracer-wire-12-blue",
+        "restraint-megalug-08"
+      ],
+      "compatibleProducts": [
+        "c-coupling-08",
+        "restraint-megalug-08",
+        "v-gate-rw-08"
+      ],
+      "crossReferences": [
+        "north-american-pipe-c900-dr18-08",
+        "ipex-blue-brute-08"
+      ],
+      "futureMunicipalStandards": [
+        "AWWA C900",
+        "NSF 61",
+        "APWA tracer wire color code"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "8 inch pvc",
+          "c900 dr18",
+          "blue pressure pipe"
+        ],
+        "intentTags": [
+          "find pipe",
+          "build material list",
+          "water main"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "r-repair-clamp-08",
+      "name": "Stainless Steel Repair Clamp",
+      "manufacturerId": "romac",
+      "manufacturer": "Romac",
+      "description": "Full-circle stainless repair clamp for emergency pipe leak repair on DI, CI, PVC, and steel pipe.",
+      "category": "Repair",
+      "subcategory": "Repair Clamps",
+      "material": "Stainless Steel",
+      "pressureRating": "150 psi",
+      "availableSizes": [
+        "6 in x 12 in",
+        "8 in x 12 in",
+        "10 in x 12 in"
+      ],
+      "weight": "31 lb",
+      "downloads": [
+        "Repair clamp submittal",
+        "OD chart",
+        "Installation sheet"
+      ],
+      "image": "generated://product-art/repair",
+      "catalogId": "romac-repair-products-2026",
+      "catalog": "Romac Repair Products Catalog",
+      "catalogPage": 64,
+      "relatedProducts": [
+        "c-coupling-08",
+        "c-sleeve-08",
+        "f-flange-adapter-08"
+      ],
+      "compatibleProducts": [
+        "p-dip-350-08",
+        "p-c900-08",
+        "sewer-sdr35-08"
+      ],
+      "crossReferences": [
+        "smith-blair-226-08x12",
+        "ford-fc1-08x12"
+      ],
+      "futureMunicipalStandards": [
+        "AWWA C230",
+        "Emergency repair approval"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "8 inch repair clamp",
+          "leak clamp",
+          "full circle clamp"
+        ],
+        "intentTags": [
+          "repair leak",
+          "emergency stock",
+          "maintenance"
+        ],
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "h-super-centurion-5",
+      "name": "Super Centurion Fire Hydrant",
+      "manufacturerId": "mueller",
+      "manufacturer": "Mueller",
+      "description": "Dry-barrel traffic-model fire hydrant with 5-1/4 inch main valve opening and MJ shoe.",
+      "category": "Hydrants",
+      "subcategory": "Fire Hydrants",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [
+        "5-1/4 in valve",
+        "6 in MJ shoe"
+      ],
+      "weight": "487 lb",
+      "downloads": [
+        "Hydrant submittal",
+        "Parts list",
+        "O&M manual"
+      ],
+      "image": "generated://product-art/hydrants",
+      "catalogId": "mueller-waterworks-2026",
+      "catalog": "Mueller Waterworks Catalog",
+      "catalogPage": 134,
+      "relatedProducts": [
+        "v-gate-rw-06",
+        "f-mj-tee-08x06",
+        "valve-box-562s"
+      ],
+      "compatibleProducts": [
+        "f-mj-tee-08x06",
+        "restraint-megalug-08",
+        "p-dip-350-06"
+      ],
+      "crossReferences": [
+        "clow-medallion-5br",
+        "kennedy-k81d-5br"
+      ],
+      "futureMunicipalStandards": [
+        "AWWA C502",
+        "Municipal hydrant color standard"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "mueller hydrant",
+          "super centurion",
+          "fire hydrant"
+        ],
+        "intentTags": [
+          "hydrant branch assembly",
+          "approved product",
+          "submittal"
+        ],
+        "confidence": 0.97
+      }
+    },
+    {
+      "id": "tyler-union-t-t1-7",
+      "name": "Mechanical Joint Cross",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size T T1 H J1 J2 J3 MJ MJ x FE †MJ x S Cross T T1 H J 1 MJ Cross",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Cross",
+      "partNumber": "T-T1",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "24x6",
+        "2x10"
+      ],
+      "dimensions": [
+        "24x6",
+        "2x10"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-t-t1-7.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 7,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-a21-11-3",
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-o-16-47"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Cross",
+          "T-T1"
+        ],
+        "intentTags": [
+          "fittings",
+          "mechanical joint cross",
+          "t t1",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-flare-90-32",
+      "name": "Mechanical Joint Bend",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "FLANGE AND FLARE 90° BEND (1/4)",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Bend",
+      "partNumber": "FLARE-90",
+      "material": "",
+      "pressureRating": "C110",
+      "availableSizes": [
+        "16x10"
+      ],
+      "dimensions": [
+        "16x10"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 32,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-a21-11-3",
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-gland-k1-92",
+        "tyler-union-o-16-47",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [
+        "tyler-union-o51-29"
+      ],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C110"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "FLARE-90",
+          "Mechanical Joint Bend"
+        ],
+        "intentTags": [
+          "fittings",
+          "flare 90",
+          "mechanical joint bend",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-g05-54",
+      "name": "Valve Box",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "G05 VALVE BOX & LID",
+      "category": "Valves",
+      "subcategory": "Valve Box",
+      "partNumber": "G05",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "4x 4"
+      ],
+      "dimensions": [
+        "4x 4"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-g05-54.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 54,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-h20-105",
+        "tyler-union-j-g05-54",
+        "tyler-union-upc-670610-54"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "G05",
+          "Valve Box"
+        ],
+        "intentTags": [
+          "g05",
+          "tyler union",
+          "valve box",
+          "valves"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-l-l1-78",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size (Inches) Pipe O.D. A B C E L L1 T-head Bolt Qty. Bolt Size Weight (w/Acc.)",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "L-L1",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-l-l1-78.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 78,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62",
+        "tyler-union-series-1500-75"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "L-L1",
+          "Mechanical Joint Sleeve",
+          "Pipe"
+        ],
+        "intentTags": [
+          "fittings",
+          "l l1",
+          "mechanical joint sleeve",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-dr-41-81",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "• Suggested hex head bolt and nut *torque recommendations for assembly of the 3000C restrainers are as provided. • For best results use the lower end of the recommended torque range for DR 41 and DR 51 PVC pipe. • *100 ft-lb for 4\"–6\" / 150 ft-lb for 8\"–12\" / 150–200 ft-lb for 14\"–16\". • 175–225 ft-lb for 18\" / 200–250 ft-lb for 20\" / 225–275 ft-lb for 24\" / 250–300 ft-lb for 30\"–36\".",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "DR-41",
+      "material": "PVC",
+      "pressureRating": "DR 41",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-dr-41-81.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 81,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62",
+        "tyler-union-series-1500-75"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "DR-41",
+          "PVC Pipe",
+          "Pipe"
+        ],
+        "intentTags": [
+          "dr 41",
+          "pipe",
+          "pvc",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-gland-k1-92",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size (In.) A Dia. DI Pipe B Hub Depth C Dia. GLAND D Dia. F Dia. J Dia. GLAND K1 Dia. K2 Dia. GLAND L M GLAND S T X Bolt Size Qty. Bolts",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "GLAND-K1",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-gland-k1-92.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 92,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-a21-11-3",
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-o-16-47",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "GLAND-K1",
+          "Pipe"
+        ],
+        "intentTags": [
+          "fittings",
+          "gland k1",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-b16-1-94",
+      "name": "Mechanical Joint Sleeve",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STANDARDS: Mechanical and *Flanged joints comply with applicable requirements of ANSI/AWWA C153/21.53 and ASME/ANSI B16.1. Ductile iron Mechanical Joint Tapping Sleeves are produced in accordance with Tyler Union manufacturer’s standard. *Note: Recess dimensions are per manufacturer’s standardization society standard practice SP-60. Meets the requirements of MSS SP-111.",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Sleeve",
+      "partNumber": "B16.1",
+      "material": "Ductile Iron",
+      "pressureRating": "C153",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-b16-1-94.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 94,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-a21-11-3",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-o-16-47",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ANSI B16",
+        "ASTM A242",
+        "ASTM A536",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C153",
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "B16.1",
+          "Mechanical Joint Sleeve",
+          "ductile Mechanical Joint Sleeve"
+        ],
+        "intentTags": [
+          "ansi b16",
+          "awwa c153",
+          "b16 1",
+          "ductile iron",
+          "fittings",
+          "mechanical joint sleeve",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-h20-105",
+      "name": "Valve Box",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STANDARDS: Produced in accordance with and meeting applicable terms and provisions of ASTM A-48. All Tyler Union valve boxes when properly installed are suitable for use in conjunction with projects utilizing American Association of State and Highway Transportation Officials (AASHTO) standards. AASHTO compliance with H20 and H40 traffic loading.",
+      "category": "Valves",
+      "subcategory": "Valve Box",
+      "partNumber": "H20",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-h20-105.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 105,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-g05-54",
+        "tyler-union-j-g05-54",
+        "tyler-union-upc-670610-54"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA M44"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "H20",
+          "Valve Box"
+        ],
+        "intentTags": [
+          "h20",
+          "tyler union",
+          "valve box",
+          "valves"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-o-16-47",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS | FLANGES C110 DUCTILE IRON FULL BODY FITTINGS Q FLANGES O Flange for DI Pipe Size O Q Reducing Flange for DI Pipe 2 6.00 0.62 3 7.50 0.75 Q 4 9.00 0.94 6 11.00 1.00 8 13.50 1.12 10 16.00 1.19 12 19.00 1.25 14 21.00 1.38 O 16 23.50 1.44 Under 8” Blind Flange 18 25.00 1.56 with Optional 2” Tap 20 27.50 1.69 24 32.00 1.88 30 38.80 2.12 Q 36 46.00 2.38 42 53.00 2.62 48 59.50 2.75 O 10” and Larger Blind Flange with Optional 2” Tap 45",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "O-16",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 47,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "O-16",
+          "Pipe",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "fittings",
+          "o 16",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-bio4-2",
+      "name": "Fire Hydrant",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "TOCS oo Er tr etree BIO4 RedUCETS 0... ec ce eee ee creer een e ner n een e nerd Ee nee Sa Se EeDeSa Sebo ecan sabe esa saber etaneabetesartenenerrtenerssrsasersstreaserssenes OD Wyes/Laterals 0... e nee nn te rene E Stee ES Estee ES ret ee rte steer tretietetirstieeetirsiieeetirtiieeetirsirs OO Flange By Flare Pieces 0... cece cece ce tre ee ner re ene nerareebenerartenenerreaeensririeeetiriieteriaserirerierces OO",
+      "category": "Fittings",
+      "subcategory": "Fire Hydrant",
+      "partNumber": "BIO4",
+      "material": "",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 2,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-a21-11-3",
+        "tyler-union-b16-1-94",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C110"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Ansi/Awwa C110 Class 125 Flange Fittings ...................Cccceceeecee",
+          "BIO4",
+          "Bends Oie Titers 298! Tocs Oo Er Tr Etree Bio4 Reducets 0... Ec Ce Eee E",
+          "Fire Hydrant",
+          "Tocs Oo Er Tr Etree Bio4 Reducets 0... Ec Ce Eee Ee Creer Een E Ner N Ee"
+        ],
+        "intentTags": [
+          "ansi awwa c110 class 125 flange fittings cccceceeecee",
+          "awwa c110",
+          "bends oie titers 298 tocs oo er tr etree bio4 reducets 0 ec ce eee e",
+          "bio4",
+          "fire hydrant",
+          "fittings",
+          "tocs oo er tr etree bio4 reducets 0 ec ce eee ee creer een e ner n ee",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-a21-11-3",
+      "name": "1-1/4 x 8-1/2 C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "(Current ANSI/AWWA revisions apply) Mechanical joint water main fittings with accessories 2\" through 64\" shall be manufactured from ductile iran in accordance with and meet all applicable terms and provisions of standards ANSI/AWWA C153/A21.53 and ANSI/AWWA (111/A21.11. Ductile iron mechanical joint fittings 2 deg through 24\" shall be rated for 350 psi working pressure. Ductile iron 30\" through 48\" shall",
+      "category": "Fittings",
+      "subcategory": "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+      "partNumber": "A21.11",
+      "material": "Ductile Iron",
+      "pressureRating": "C153",
+      "availableSizes": [
+        "1-1/4 x 8-1/2",
+        "8 x 3"
+      ],
+      "dimensions": [
+        "1-1/4 x 8-1/2",
+        "8 x 3"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-a21-11-3.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 3,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ANSI 304",
+        "ANSI 316",
+        "ASTM A242",
+        "AWWA C111",
+        "AWWA C153"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "(Current Ansi/Awwa Revisions Apply) Mechanical Joint Water Main Fittings",
+          "1-1/4 x 8-1/2 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "1-1/4x8-1/2 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "1-1/4x8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "8 x 3 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "8 x 3 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "8x3 1-1/4 x 8-1/2 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "8x3 Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "A21.11",
+          "A21.11 (Current Revision). Transition Gaskets Provided By Tyler And Test",
+          "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M",
+          "Rubber A21.11 (Current Revision). Transition Gaskets Provided By Tyler And Test",
+          "Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "Stainless Steel Sizes: 5/8 X 3 Through 1-1/4 X 8-1/2. Standards: Ansi/Awwa (111/A21.11.",
+          "ductile (Current Ansi/Awwa Revisions Apply) Mechanical Joint Water Main Fittings",
+          "ductile C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) M"
+        ],
+        "intentTags": [
+          "1 1 4 x 8 1 2",
+          "8 x 3",
+          "a21 11",
+          "a21 11 current revision transition gaskets provided by tyler and test",
+          "ansi 304",
+          "ansi 316",
+          "astm a242",
+          "awwa c111",
+          "awwa c153",
+          "c153 ductile iron compact fittings current ansi awwa revisions apply m",
+          "current ansi awwa revisions apply mechanical joint water main fittings",
+          "ductile iron",
+          "fittings",
+          "products",
+          "rubber",
+          "sizes 5 8 x 3 through 1 1 4 x 8 1 2 standards ansi awwa 111 a21 11",
+          "stainless steel",
+          "tyler union"
+        ],
+        "confidence": 0.92
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-approved-c153-6",
+      "name": "Mechanical Joint Bend",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "MECHANICAL JOINT FITTINGS | DUAL PURPOSE CUTTING-IN SLEEVE ~G)ins <Fu> APPROVED C153 DUCTILE IRON COMPACT FITTINGS T Cutting-In Sleeve with Dual Purpose Accessories",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Bend",
+      "partNumber": "APPROVED-C153",
+      "material": "Ductile Iron",
+      "pressureRating": "C153",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 6,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "APPROVED-C153",
+          "Mechanical Joint Bend",
+          "Mechanical Joint Fittings | Adapters ~Q)Xx <'U> Approved C153 Ductile Ir",
+          "Mechanical Joint Sleeve",
+          "Mechanical Joint Tee",
+          "Reducer",
+          "ductile Mechanical Joint Bend",
+          "ductile Mechanical Joint Fittings | Adapters ~Q)Xx <'U> Approved C153 Ductile Ir",
+          "ductile Mechanical Joint Sleeve",
+          "ductile Mechanical Joint Tee",
+          "ductile Reducer",
+          "ductile ~ Gx <Fu> Union-Tite Fittings | Tees Tyler Union Approved C153 Ductile I",
+          "~ Gx <Fu> Union-Tite Fittings | Tees Tyler Union Approved C153 Ductile I"
+        ],
+        "intentTags": [
+          "approved c153",
+          "ductile iron",
+          "fittings",
+          "gx fu union tite fittings tees tyler union approved c153 ductile i",
+          "mechanical joint bend",
+          "mechanical joint fittings adapters q xx u approved c153 ductile ir",
+          "mechanical joint sleeve",
+          "mechanical joint tee",
+          "reducer",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-h-j1-7",
+      "name": "4x3 Mechanical Joint Tee",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size T TI H J1 J2 J3 MJ MJxFE tMJxS Cross T m1 H Ji MJ Cross fs | os | oe\" so | coo | on | fe] | | Ponce as | ae [a] 4x3 0.35 0.34 3.50 4.00 6.50 34 39 3.50 4.00 [ss | oo [oo <a | coo | eo | - [a] se | | |S Pest ie | se [oe",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Tee",
+      "partNumber": "H-J1",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "4x3"
+      ],
+      "dimensions": [
+        "4x3"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-h-j1-7.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 7,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "4 x 3 4x3 Mechanical Joint Cross",
+          "4 x 3 Mechanical Joint Cross",
+          "4x3 4x3 Mechanical Joint Cross",
+          "4x3 Mechanical Joint Cross",
+          "H-J1",
+          "Mechanical Joint Cross",
+          "Mechanical Joint Tee"
+        ],
+        "intentTags": [
+          "4x3",
+          "fittings",
+          "h j1",
+          "mechanical joint cross",
+          "mechanical joint tee",
+          "tyler union"
+        ],
+        "confidence": 0.77
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-s27-12",
+      "name": "Adapter Weights Include Swivel Glands. 6 0.37 6.00 12.00 36 35 3.50 37 1",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Adapter weights include swivel glands. 6 0.37 6.00 12.00 36 35 3.50 37 10 . 0.41 6.00 12.00 69 59 3.50 70 12 0.43 6.00 12.00 88 88 3.75 101 [14 ost oo] i200 =| S27 Ss S| S|",
+      "category": "Fittings",
+      "subcategory": "Adapter Weights Include Swivel Glands. 6 0.37 6.00 12.00 36 35 3.50 37 1",
+      "partNumber": "S27",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 12,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Adapter Weights Include Swivel Glands. 6 0.37 6.00 12.00 36 35 3.50 37 1",
+          "S27"
+        ],
+        "intentTags": [
+          "adapter weights include swivel glands 6 0 37 6 00 12 00 36 35 3 50 37 1",
+          "fittings",
+          "s27",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-approved-c110-17",
+      "name": "Mechanical Joint Bend",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "APPROVED C110 DUCTILE IRON FULL BODY FITTINGS Fittings can be supplied with tap sizes and located to ANSI B16.1 and MSS-SP-45. Specify fitting size, tap location by letter {refer to drawings below) and tap size by NPT dimension, on order.",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Bend",
+      "partNumber": "APPROVED-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 17,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ANSI B16"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "APPROVED-C110",
+          "Approved C110 Ductile Iron Full Body Fittings (Current Ansi/Awwa Revisio",
+          "Approved C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied W",
+          "Approved C110 Ductile Iron Full Body Fittings Flanges Sizes Domestic Imp",
+          "Class 125 Flange Iron Fittings Gn <Fu> Approved C110 Ductile Iron Full B",
+          "Class 125 Flange Iron Fittings | Tap Locations ~ Gye <Fu> Approved C110",
+          "Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Approved C110 Ductile I",
+          "Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Nt) Tyler Valen Approve",
+          "Class 125 Flange Iron Fittings | Wyes ~Q)Xx <Fu> Qd Tye Uaten Approved C",
+          "Mechanical Joint Bend",
+          "Mechanical Joint Cap",
+          "Mechanical Joint Sleeve",
+          "Mechanical Joint Tee",
+          "Reducer",
+          "Tyler Union Approved C110 Ductile Iron Full Body Fittings A A Tees And C",
+          "Tyter Vater Approved C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y",
+          "ductile Approved C110 Ductile Iron Full Body Fittings (Current Ansi/Awwa Revisio",
+          "ductile Approved C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied W",
+          "ductile Approved C110 Ductile Iron Full Body Fittings Flanges Sizes Domestic Imp",
+          "ductile Class 125 Flange Iron Fittings Gn <Fu> Approved C110 Ductile Iron Full B",
+          "ductile Class 125 Flange Iron Fittings | Tap Locations ~ Gye <Fu> Approved C110",
+          "ductile Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Approved C110 Ductile I",
+          "ductile Class 125 Flange Iron Fittings | Tees ~Q)Xx <Fu> Nt) Tyler Valen Approve",
+          "ductile Class 125 Flange Iron Fittings | Wyes ~Q)Xx <Fu> Qd Tye Uaten Approved C",
+          "ductile Mechanical Joint Bend",
+          "ductile Mechanical Joint Cap",
+          "ductile Mechanical Joint Sleeve",
+          "ductile Mechanical Joint Tee",
+          "ductile Reducer",
+          "ductile Tyler Union Approved C110 Ductile Iron Full Body Fittings A A Tees And C",
+          "ductile Tyter Vater Approved C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y",
+          "ductile ~ Gx <Fm> Class 125 Flange Iron Fittings | Tees Tyter Vater Approved C11",
+          "~ Gx <Fm> Class 125 Flange Iron Fittings | Tees Tyter Vater Approved C11"
+        ],
+        "intentTags": [
+          "ansi b16",
+          "approved c110",
+          "approved c110 ductile iron full body fittings current ansi awwa revisio",
+          "approved c110 ductile iron full body fittings fittings can be supplied w",
+          "approved c110 ductile iron full body fittings flanges sizes domestic imp",
+          "class 125 flange iron fittings gn fu approved c110 ductile iron full b",
+          "class 125 flange iron fittings tap locations gye fu approved c110",
+          "class 125 flange iron fittings tees q xx fu approved c110 ductile i",
+          "class 125 flange iron fittings tees q xx fu nt tyler valen approve",
+          "class 125 flange iron fittings wyes q xx fu qd tye uaten approved c",
+          "ductile iron",
+          "fittings",
+          "gx fm class 125 flange iron fittings tees tyter vater approved c11",
+          "mechanical joint bend",
+          "mechanical joint cap",
+          "mechanical joint sleeve",
+          "mechanical joint tee",
+          "reducer",
+          "tyler union",
+          "tyler union approved c110 ductile iron full body fittings a a tees and c",
+          "tyter vater approved c110 ductile iron full body fittings y t y y"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-p64-17",
+      "name": "C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "C110 DUCTILE IRON FULL BODY FITTINGS - Y \"T Y - ~ Y ~- 7 x va P64 ya . 11 1/4 deg (1/32) BENDS CL Opyrarmicrerrurarcan fa ges ar rep ep appnepenyp",
+      "category": "Fittings",
+      "subcategory": "C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1",
+      "partNumber": "P64",
+      "material": "Ductile Iron",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 17,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1",
+          "P64",
+          "ductile C110 Ductile Iron Full Body Fittings - Y \"T Y - ~ Y ~- 7 X Va P64 Ya . 1"
+        ],
+        "intentTags": [
+          "c110 ductile iron full body fittings y t y y 7 x va p64 ya 1",
+          "ductile iron",
+          "fittings",
+          "p64",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-y-2m-18",
+      "name": "Mechanical Joint Cross",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "C110 DUCTILE IRON FULL BODY FITTINGS a a TEES AND CROSSES ees \" - OR ot Size Weight yin pt Run Branch =X Y 2M) MSXPEXM -MIXMJXFE _Cross",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Cross",
+      "partNumber": "Y-2M",
+      "material": "Ductile Iron",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 18,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Cross",
+          "Y-2M",
+          "ductile Mechanical Joint Cross"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "fittings",
+          "mechanical joint cross",
+          "tyler union",
+          "y 2m"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-weights-c110-23",
+      "name": "~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "~ Gx <u> MECHANICAL JOINT FITTINGS | WYES / LATERALS / GLANDS / Neco KITS & WEIGHTS C110 DUCTILE IRON FULL BODY FITTINGS eS",
+      "category": "Fittings",
+      "subcategory": "~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit",
+      "partNumber": "WEIGHTS-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 23,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Neco Kits & Weights C110 Ductile Iron Full Body Fittings Es Ae) 2 Law A",
+          "WEIGHTS-C110",
+          "ductile Neco Kits & Weights C110 Ductile Iron Full Body Fittings Es Ae) 2 Law A",
+          "ductile ~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit",
+          "~ Gx <U> Mechanical Joint Fittings | Wyes / Laterals / Glands / Neco Kit"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "fittings",
+          "gx u mechanical joint fittings wyes laterals glands neco kit",
+          "neco kits weights c110 ductile iron full body fittings es ae 2 law a",
+          "tyler union",
+          "weights c110"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-wa-c153-a21-53-24",
+      "name": "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Push-on joint ductile iron fittings size 4\" through 24\" shall be produced in accordance with all applicable terms and provisions of ANSI/AW WA C153/A21.53. Fittings are cement lined and seal coated in accordance with ANSI/AWWA C104/A21.4. Joints shall be in accordance with manufacturer's design with bell sockets designed to receive pressure pipe 0.D.s as specified in ANSI/AWWA (C151/A21.51 and AWWA C900 TABLE 2. The working pressure rating shall be 350 psi, except for wyes and",
+      "category": "Fittings",
+      "subcategory": "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+      "partNumber": "WA-C153/A21.53",
+      "material": "Ductile Iron",
+      "pressureRating": "C153",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 24,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C104",
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+          "Pipe",
+          "WA-C153/A21.53",
+          "ductile C153 Ductile Iron Compact Fittings (Current Ansi/Awwa Revisions Apply) P",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "awwa c104",
+          "awwa c900",
+          "c153 ductile iron compact fittings current ansi awwa revisions apply p",
+          "ductile iron",
+          "fittings",
+          "pipe",
+          "tyler union",
+          "wa c153 a21 53"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-s-500-27",
+      "name": "6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "TEES . Weight Size T m1 H Hn J 3 UT x UT UT x Hange , UT x PE Crosses | 6x4 oo0--s|_ 0s |S 500 | Soo | PP",
+      "category": "Fittings",
+      "subcategory": "Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+      "partNumber": "S-500",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "6x4"
+      ],
+      "dimensions": [
+        "6x4"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-s-500-27.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 27,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "6 x 4 6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+          "6 x 4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+          "6x4 6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+          "6x4 Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |",
+          "S-500",
+          "Tees . Weight Size T M1 H Hn J 3 Ut X Ut Ut X Hange , Ut X Pe Crosses |"
+        ],
+        "intentTags": [
+          "6x4",
+          "fittings",
+          "s 500",
+          "tees weight size t m1 h hn j 3 ut x ut ut x hange ut x pe crosses",
+          "tyler union"
+        ],
+        "confidence": 0.77
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-o51-29",
+      "name": "16x10 Mechanical Joint Cap",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "axi2 ost | 047 | 400 6.00 104 SG Size =o! T t cap Plug 16x6 0.52 0.45 11.00 13.00 94 133 4 048 0.50 5.30 80 wexs 082 [ 046 [ 900 1100 [ 104 at 6 048 050 | 530 23.0 16x10___0.52 7.00 9.00 8 O51 0.50 32.0",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Cap",
+      "partNumber": "O51",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "16x10",
+        "16x6"
+      ],
+      "dimensions": [
+        "16x10",
+        "16x6"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-o51-29.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 29,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [
+        "tyler-union-flare-90-32"
+      ],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "16 x 10 16x10 Mechanical Joint Cap",
+          "16 x 10 Mechanical Joint Cap",
+          "16 x 6 16x10 Mechanical Joint Cap",
+          "16 x 6 Mechanical Joint Cap",
+          "16x10 16x10 Mechanical Joint Cap",
+          "16x10 Mechanical Joint Cap",
+          "16x6 16x10 Mechanical Joint Cap",
+          "16x6 Mechanical Joint Cap",
+          "Mechanical Joint Cap",
+          "O51"
+        ],
+        "intentTags": [
+          "16x10",
+          "16x6",
+          "fittings",
+          "mechanical joint cap",
+          "o51",
+          "tyler union"
+        ],
+        "confidence": 0.77
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-p-90-33",
+      "name": "Mechanical Joint Tee",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "P 90 90 deg LR Tee 90' Diameter | 3 | 4ge | 500 | oso | so |e] || 3 3.88 5/8 4 | 4 | sso | 600 | oso [ 200 | so | 6 | 6 | ss | 4 a7 | 3/ 4 | 6 | 700 | 700 | o62 | 250 | 83 | wo | ms | es | 4",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Tee",
+      "partNumber": "P-90",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 33,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Tee",
+          "P-90"
+        ],
+        "intentTags": [
+          "fittings",
+          "mechanical joint tee",
+          "p 90",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-q-14-39",
+      "name": "Mechanical Joint Reducing Tee",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Reducing Flange for Steel Pipe a | 10 | 100 [ aro [ 19a [25 [oso | - [36 | 38 Ts Ts 12 | 1900 | 1.25 2.19 63 61 57 73 85 Q 14 | 2100 | 1.38 2.25 - 59 61 116 120",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Reducing Tee",
+      "partNumber": "Q-14",
+      "material": "Steel",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 39,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Reducing Tee",
+          "Q-14",
+          "Steel Mechanical Joint Reducing Tee"
+        ],
+        "intentTags": [
+          "fittings",
+          "mechanical joint reducing tee",
+          "q 14",
+          "steel",
+          "tyler union"
+        ],
+        "confidence": 0.74
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-mss-sp-45-40",
+      "name": "C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "C110 DUCTILE IRON FULL BODY FITTINGS Fittings can be supplied with tap sizes and located to ANSI B16.1 and MSS-SP-45. Specify fitting size, tap location by letter {refer to drawings below) and tap size by NPT dimension, on order. NOTE: Boss is always required at location \"Y\" or \"V\" on straight and reducing sizes of 90 deg degree bends, and on tapered sides",
+      "category": "Fittings",
+      "subcategory": "C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S",
+      "partNumber": "MSS-SP-45",
+      "material": "Ductile Iron",
+      "pressureRating": "C110",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 40,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ANSI B16"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S",
+          "MSS-SP-45",
+          "Reducer",
+          "ductile C110 Ductile Iron Full Body Fittings Fittings Can Be Supplied With Tap S"
+        ],
+        "intentTags": [
+          "ansi b16",
+          "c110 ductile iron full body fittings fittings can be supplied with tap s",
+          "ductile iron",
+          "fittings",
+          "mss sp 45",
+          "reducer",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t-45-40",
+      "name": "Mechanical Joint Bend",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "T S R R T 45 deg Bend Concentric Reducer Eccentric Reducer ~ ga. Ey TYLER UNION'",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Bend",
+      "partNumber": "T-45",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 40,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Bend",
+          "T-45"
+        ],
+        "intentTags": [
+          "fittings",
+          "mechanical joint bend",
+          "t 45",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-fittings-c110-41",
+      "name": "Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS C110 DUCTILE IRON FULL BODY FITTINGS (Current ANSI/AWWA revisions apply) Class 250 flanged fittings, 2\" through 30\", shall be manufactured of ductile iron in accordance with all applicable terms and",
+      "category": "Fittings",
+      "subcategory": "Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur",
+      "partNumber": "FITTINGS-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 41,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur",
+          "FITTINGS-C110",
+          "ductile Class 250 Flange Iron Fittings C110 Ductile Iron Full Body Fittings (Cur"
+        ],
+        "intentTags": [
+          "class 250 flange iron fittings c110 ductile iron full body fittings cur",
+          "ductile iron",
+          "fittings",
+          "fittings c110",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-bends-c110-42",
+      "name": "Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS | BENDS C110 DUCTILE IRON FULL BODY FITTINGS LE - S 7 NE '\\ <a \\,",
+      "category": "Fittings",
+      "subcategory": "Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti",
+      "partNumber": "BENDS-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 42,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "BENDS-C110",
+          "Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti",
+          "ductile Class 250 Flange Iron Fittings | Bends C110 Ductile Iron Full Body Fitti"
+        ],
+        "intentTags": [
+          "bends c110",
+          "class 250 flange iron fittings bends c110 ductile iron full body fitti",
+          "ductile iron",
+          "fittings",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-tees-c110-44",
+      "name": "Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS | TEES C110 DUCTILE IRON FULL BODY FITTINGS H H H H",
+      "category": "Fittings",
+      "subcategory": "Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin",
+      "partNumber": "TEES-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 44,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin",
+          "TEES-C110",
+          "ductile Class 250 Flange Iron Fittings | Tees C110 Ductile Iron Full Body Fittin"
+        ],
+        "intentTags": [
+          "class 250 flange iron fittings tees c110 ductile iron full body fittin",
+          "ductile iron",
+          "fittings",
+          "tees c110",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-reducers-c110-45",
+      "name": "Reducer",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS | REDUCERS C110 DUCTILE IRON FULL BODY FITTINGS L---_-_~ - L ba : 7",
+      "category": "Fittings",
+      "subcategory": "Reducer",
+      "partNumber": "REDUCERS-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 45,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "REDUCERS-C110",
+          "Reducer",
+          "ductile Reducer"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "fittings",
+          "reducer",
+          "reducers c110",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-laterals-c110-46",
+      "name": "Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "CLASS 250 FLANGE IRON FITTINGS | WYES / LATERALS C110 DUCTILE IRON FULL BODY FITTINGS Va \\ < Hl",
+      "category": "Fittings",
+      "subcategory": "Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full",
+      "partNumber": "LATERALS-C110",
+      "material": "Ductile Iron",
+      "pressureRating": "CLASS 250",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 46,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full",
+          "LATERALS-C110",
+          "ductile Class 250 Flange Iron Fittings | Wyes / Laterals C110 Ductile Iron Full"
+        ],
+        "intentTags": [
+          "class 250 flange iron fittings wyes laterals c110 ductile iron full",
+          "ductile iron",
+          "fittings",
+          "laterals c110",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-upc-670610-54",
+      "name": "Valve Box",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Item/Description Increase 670610 Weight UPC 670610 Weight \\ ' / 7 ung Wee wi er a = **D=Domestic ND=Import HD = Heavy Duty Weight hae ae Specialty Tops . | ; G05 VALVE BOX & LID",
+      "category": "Valves",
+      "subcategory": "Valve Box",
+      "partNumber": "UPC-670610",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-upc-670610-54.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 54,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-g05-54",
+        "tyler-union-h20-105",
+        "tyler-union-j-g05-54"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "UPC-670610",
+          "Valve Box"
+        ],
+        "intentTags": [
+          "tyler union",
+          "upc 670610",
+          "valve box",
+          "valves"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-j-g05-54",
+      "name": "Valve Box",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "(Uses Standard 5 1/4 Lids) Sq ? EEE Description 670610 VOM gaogig Weight - ; - -_ . \"J G05 Valve Box| 605010 42 605005 42 7 aN | GOS Lid 502551 | 16 605000 16 a a ; ia \"\\, G05 Box & Lid| 506011 58 605007 58",
+      "category": "Valves",
+      "subcategory": "Valve Box",
+      "partNumber": "J-G05",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-j-g05-54.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 54,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-g05-54",
+        "tyler-union-h20-105",
+        "tyler-union-upc-670610-54"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "J-G05",
+          "Valve Box"
+        ],
+        "intentTags": [
+          "j g05",
+          "tyler union",
+          "valve box",
+          "valves"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-submittal-100-56",
+      "name": "Domestic Product Submittal 100% Domestic Domestic Gland With Import Comp",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "DOMESTIC PRODUCT SUBMITTAL 100% Domestic Domestic gland with import components A Proven Third-Generation Mechanical Joint Restraint",
+      "category": "Fittings",
+      "subcategory": "Domestic Product Submittal 100% Domestic Domestic Gland With Import Comp",
+      "partNumber": "SUBMITTAL-100",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-submittal-100-56.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 56,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Domestic Product Submittal 100% Domestic Domestic Gland With Import Comp",
+          "SUBMITTAL-100"
+        ],
+        "intentTags": [
+          "domestic product submittal 100 domestic domestic gland with import comp",
+          "fittings",
+          "submittal 100",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-iso-2531-56",
+      "name": "51 in Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "culmination of 20 years of engineering and testing. Designed and proven to restrain plain end ductile iron pipe conforming : : : .: to ANSI/AWWA C151/A21.51 in diameters 3 deg -48\" with a maximum Asa third-generation restraint, TUFGrip is the best surface hardness valvue of 250 Brinell at the engagement paint of the available technology in the waterworks market for wedges. (ISO 2531 for Ductile Iron Pipe specifies a maximum hardness",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "ISO-2531",
+      "material": "Ductile Iron",
+      "pressureRating": "C151",
+      "availableSizes": [
+        "51 in"
+      ],
+      "dimensions": [
+        "51 in"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-iso-2531-56.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 56,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C151",
+        "AWWA C153"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "51 in 51 in Pipe",
+          "51 in Pipe",
+          "51 inch 51 in Pipe",
+          "51 inch Pipe",
+          "ISO-2531",
+          "Pipe",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "51 in",
+          "awwa c110",
+          "awwa c111",
+          "awwa c151",
+          "awwa c153",
+          "ductile iron",
+          "fittings",
+          "iso 2531",
+          "meters",
+          "pipe",
+          "tools",
+          "tyler union"
+        ],
+        "confidence": 0.97
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-iso-9001-2015-56",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Color coded black for pipe type (ductile/*cast iron/*steel). *Note: Refer to the following pages for cast iron and steel pipe applications. ISO 9001-2015 Registered Listed with Underwriters Laboratory Factory Mutual Approved Product Source/Type Name of Project Name of Contractor Project Engineer Spec. Section and/or",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "ISO-9001-2015",
+      "material": "Cast Iron",
+      "pressureRating": "C909",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-iso-9001-2015-56.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 56,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02241",
+        "AWWA C111",
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Cast Iron Pipe",
+          "E =T-Bolts/Nut Are Produced From High-Strength, Low-Alloy Steel Per Ansi",
+          "ISO-9001-2015",
+          "PVC Pipe",
+          "Pipe",
+          "Steel E =T-Bolts/Nut Are Produced From High-Strength, Low-Alloy Steel Per Ansi",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "astm 02241",
+          "awwa c111",
+          "awwa c900",
+          "cast iron",
+          "ductile iron",
+          "e t bolts nut are produced from high strength low alloy steel per ansi",
+          "fittings",
+          "iso 9001 2015",
+          "pipe",
+          "pvc",
+          "steel",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-j-k2-57",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "MJ TUFGRIPTM TLD SPLIT PRODUCT SUBMITTAL SERIES 1000s FOR DUCTILE IRON PIPE J K2",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "J-K2",
+      "material": "Ductile Iron",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-j-k2-57.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 57,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62",
+        "tyler-union-series-1500-75"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "J-K2",
+          "PVC Pipe",
+          "Pipe",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "j k2",
+          "pipe",
+          "pvc",
+          "tyler union"
+        ],
+        "confidence": 0.74
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-1000-57",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "AND G@anker inva Mu Frrrove Mus SERIES 1000 FOR DUCTILE IRON PIPE cf\" 1. Ensure the beveled pipe end to be joined and mechanical joint socket is clean and Castiaan ot [ deg free of debris. Slide the black TUFGrip onto the pipe to be restrained. The TUFGrip Fae a | a r) : compression lip extension must be toward the beveled end of the pipe to be restrained.",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-1000",
+      "material": "Ductile Iron",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-1000-57.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 57,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "SERIES-1000",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "fittings",
+          "pipe",
+          "series 1000",
+          "tyler union"
+        ],
+        "confidence": 0.74
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t5080-57",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size (In.) Part #- Gland Only Part # - Gland Only Wedge T-head Bolt Gland Weight Pressure Pipe 0. Hybrid 100% Domestic Qty. Bolt Qty. Size weight (Ibs.) (w/Acc.) Rating 540823 600900 poe ex | 6ST | 8508 | 4 515944 600905 po a ae toa fs T5080",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "T5080",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-t5080-57.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 57,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "T5080"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "t5080",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-1000s-62",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "SERIES 1000S ; \\- eS *-_ \\ FOR DUCTILE IRON PIPE -- e A Proven Third-Generation | _",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-1000S",
+      "material": "Ductile Iron",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-1000s-62.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 62,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1500-75"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "SERIES-1000S",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "ductile iron",
+          "pipe",
+          "series 1000s",
+          "tyler union"
+        ],
+        "confidence": 0.74
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t5090-63",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size (In. Part #- Gland Only Part # - Gland Only Wedge T-head Bolt Gland Weight *Pressure _- Pipe 0.D. Domestic Non-Domestic Qty. Bolt Qty. Size Weight (Ibs.) (w/Acc.) Rating (Inches) Poa TNA asc axe toa 5080 | 8 | -waA__ 495925 Ps axa ft T5090",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "T5090",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-t5090-63.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 63,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "T5090"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "t5090",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t3850-63",
+      "name": "495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "495949 Pax Teo T2550 tt 12 495956 p 8 Tax Tos Taos T3850 13.20 **ADDITIONAL SERIES 2000S SPLIT TLP-PVC MJ TUFGripTM RESTRAINT RATINGS . AWWA C900 ASTM D2241",
+      "category": "Fittings",
+      "subcategory": "495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+      "partNumber": "T3850",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-t3850-63.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 63,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM D2241",
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "12 495956 P 8 Tax Tos Taos T3850 13.20 **Additional Series 2000S Split T",
+          "495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+          "PVC 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additional Series 2000S Split T",
+          "PVC 495949 Pax Teo T2550 Tt 12 495956 P 8 Tax Tos Taos T3850 13.20 **Additio",
+          "T3850"
+        ],
+        "intentTags": [
+          "12 495956 p 8 tax tos taos t3850 13 20 additional series 2000s split t",
+          "495949 pax teo t2550 tt 12 495956 p 8 tax tos taos t3850 13 20 additio",
+          "astm d2241",
+          "awwa c900",
+          "fittings",
+          "pvc",
+          "t3850",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-dr14-63",
+      "name": "**Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "requirements of ANSIVAWWA C111/A21.11. restraint to fitting connecting T-head bolts and hex nuts. For use on water * System pressure rating *305 psi for DR14, *235 psi for DR18, *165 psi or wastewater pipelines subject to hydrostatic pressure, and tested in for DR25. *Derated if all T-head bolts provided cannot be installed. accordance with ASTM 02774 or AWWA C600. *Note: 10 deg and 12\" fittings ; oo, ; ; ; may have a single top/bottom restraining lug, contact Tyler Union for",
+      "category": "Fittings",
+      "subcategory": "**Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+      "partNumber": "DR14",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-dr14-63.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 63,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02774",
+        "ASTM D2241",
+        "AWWA C600",
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "**Additional Series 2000S Split Tlp-Pvc Mj Tufgrip* Restraint Ratings Aw",
+          "**Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+          "DR14",
+          "HDPE Pipe",
+          "PVC **Additional Series 2000S Split Tlp-Pvc Mj Tufgrip* Restraint Ratings Aw",
+          "PVC **Additional Series 2000S Split Tlp-Pvc Mj Tufgriptm Restraint Ratings .",
+          "Pipe"
+        ],
+        "intentTags": [
+          "additional series 2000s split tlp pvc mj tufgrip restraint ratings aw",
+          "additional series 2000s split tlp pvc mj tufgriptm restraint ratings",
+          "astm 02774",
+          "astm d2241",
+          "awwa c600",
+          "awwa c900",
+          "awwa c906",
+          "awwa c909",
+          "dr14",
+          "fittings",
+          "hdpe",
+          "pipe",
+          "pvc",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-step6-64",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STEP 5 STEP6&7 STEP8&9 1. Ensure the beveled pipe end to be joined and mechanical joint of the MJ fitting bolt flange. Making sure the TUFGrip is centered socket are clean and free of debris. around the pipe's wall, hand tighten all the remaining T-head bolts 2. Lubricate the pipe end and exterior plus the inside surface of gasket and nuts. If joint deflection 's needed, only deflect the Pipe in",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "STEP6",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-step6-64.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 64,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "STEP6"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "step6",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-pvc0-d2241-65",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Color coded red for pipe type (C900 PVC/ *C909 PVC0/D2241 PVC). *Note: Refer to next page for C909 pipe applications. ISO 9001-2015 Registered Listed with Underwriters Laboratory Factory Mutual Approved Product Source/Type Name of Project Name of Contractor Project Engineer Spec. Section and/or",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "PVC0/D2241",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-pvc0-d2241-65.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 65,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-series-1000s-62",
+        "tyler-union-series-1500-75"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "PVC Pipe",
+          "PVC0/D2241",
+          "Pipe"
+        ],
+        "intentTags": [
+          "pipe",
+          "pvc",
+          "pvc0 d2241",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-2000-66",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "- 36 38.48 | 39.60 | 43.75 | 46.29 | 46.08 | 1-1/8 SERIES 2000 TLP-PVC TUFGrip* - APPLICATION CHART Size (In.) Part #- Gland Only Part # - Gland Only Wedge T-head Bolt Gland Weight Pressure Pipe 0. Hybrid 100% Domestic Qty. Bolt Oty. Size weight (Ibs.) (w/Acc.) Rating",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-2000",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-2000-66.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 66,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "PVC Pipe",
+          "Pipe",
+          "SERIES-2000"
+        ],
+        "intentTags": [
+          "astm 02241",
+          "awwa c900",
+          "awwa c905",
+          "awwa c906",
+          "fittings",
+          "pipe",
+          "pvc",
+          "series 2000",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-r14-66",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size (In.) Part #- Gland Only Part # - Gland Only Wedge T-head Bolt Gland Weight Pressure Pipe 0. Hybrid 100% Domestic Qty. Bolt Oty. Size weight (Ibs.) (w/Acc.) Rating CALL | NAT ex [oto *305/ R14 | 4 516002 601000 er es ee ee ea *305/DR14 | 4.50-4.80",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "R14",
+      "material": "",
+      "pressureRating": "DR14",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-r14-66.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 66,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "R14"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "r14",
+          "tyler union"
+        ],
+        "confidence": 0.72
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-dri4-67",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "**ADDITIONAL SERIES 2000 TLP-TUF GRIP* RESTRAINT RATINGS AWWA C900 AWWA C905 ASTM 02241 HDPE* AWWA C906 Size (In) DRI4 DRi8 DR25 DR18 DR25 DR325 SDRI7 SDR21 SDR26 DR7.3 DR9 DR11 DR13.5 DR17 Pos fest Ts | 00] to] ts | tt",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "DRI4",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-dri4-67.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 67,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "**Additional Series 2000 Tlp-Tuf Grip* Restraint Ratings Awwa C900 Awwa",
+          "DRI4",
+          "HDPE **Additional Series 2000 Tlp-Tuf Grip* Restraint Ratings Awwa C900 Awwa",
+          "PVC Pipe",
+          "Pipe"
+        ],
+        "intentTags": [
+          "additional series 2000 tlp tuf grip restraint ratings awwa c900 awwa",
+          "astm 02241",
+          "awwa c900",
+          "awwa c905",
+          "awwa c906",
+          "dri4",
+          "fittings",
+          "hdpe",
+          "pipe",
+          "pvc",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-2000s-72",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "SERIES 2000S TLP-PVC MJ TUFGrip* - APPLICATION CHART Size (In.) Part #- Gland Only Part # - Gland Only Wedge T-head Bolt Gland Weight *Pressure _- Pipe 0.D. Domestic Non-Domestic Qty. Bolt Oty. Size Weight (Ibs.) | (w/Acc.) Rating (Inches) Poa NA ssz2 a 8 8/2\" *305/DR14",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-2000S",
+      "material": "PVC",
+      "pressureRating": "DR14",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-2000s-72.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 72,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "PVC Pipe",
+          "Pipe",
+          "SERIES-2000S"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "pvc",
+          "series 2000s",
+          "tyler union"
+        ],
+        "confidence": 0.79
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-wa-t7900-72",
+      "name": "2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "2 of WA T7900 TT a aT. *305/ R14 **ADDITIONAL SERIES 2000S SPLIT TLP-PVC MJ TUFGrip* RESTRAINT RATINGS AWWA C900 ASTM D2241 Size (In.)",
+      "category": "Fittings",
+      "subcategory": "2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+      "partNumber": "WA-T7900",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-wa-t7900-72.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 72,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM D2241",
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+          "PVC 2 Of Wa T7900 Tt A At. *305/ R14 **Additional Series 2000S Split Tlp-Pvc",
+          "WA-T7900"
+        ],
+        "intentTags": [
+          "2 of wa t7900 tt a at 305 r14 additional series 2000s split tlp pvc",
+          "astm d2241",
+          "awwa c900",
+          "fittings",
+          "pvc",
+          "tyler union",
+          "wa t7900"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-1500-75",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "**SERIES 1500 TDW-TUF GRIPTM RESTRAINT RATINGS Ductile Pipe AWWA C900 AWWA C905 AWWA C909 ASTM 02241 HDPE* AWWA C906 Size (In.) 151/A2151 DR14 DR18 OR25 DRI8 ODR25 DR325 SDR17 SDR21 SDR26 OR7.3 DRS ORI ODRI35 ODRI7 | 4 | so 305 | za | tes | | | | zasvisoe | 280 | 200 160 | 254 | 200 | 160 128 | 100",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-1500",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-1500-75.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 75,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "AWWA C909"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "HDPE Pipe",
+          "PVC Pipe",
+          "Pipe",
+          "SERIES-1500"
+        ],
+        "intentTags": [
+          "astm 02241",
+          "awwa c900",
+          "awwa c905",
+          "awwa c906",
+          "awwa c909",
+          "fittings",
+          "hdpe",
+          "pipe",
+          "pvc",
+          "series 1500",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-tt-850-75",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": ". Part # - Gland Only T-head . Gland Weight . C-900 . Size (In.) Non-Domestic Wedge Qty. Bolt Oty. Bolt Size weight (Ibs.) (w/Acc.) DI Pipe C-905 Pipe 0.0. | 4 602000 pa ax eye tt TT 850 *305/0R14 | 6 602005 ee ee ee ee *305/0R14 [6.90 |",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "TT-850",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-tt-850-75.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 75,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "TT-850"
+        ],
+        "intentTags": [
+          "fittings",
+          "pipe",
+          "tt 850",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-a2151-76",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Ductile Pipe AWWA C900 AWWA C905 AWWA C909 ASTM 02241 HDPE* AWWA C906 Size (In.) 151/A2151 DR14 DR18 OR25 DRI8 ODR25 DR325 SDR17 SDR21 SDR26 OR7.3 DRS ORI ODRI35 ODRI7 | 4 | so 305 | za | tes | | | | zasvisoe | 280 | 200 160 | 254 | 200 | 160 128 | 100 235 Tl 20 160 | 25a | 200 | 160 128 | 100",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "A2151",
+      "material": "HDPE",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-a2151-76.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 76,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02241",
+        "AWWA C900",
+        "AWWA C905",
+        "AWWA C906",
+        "AWWA C909"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "A2151",
+          "HDPE Pipe",
+          "Pipe"
+        ],
+        "intentTags": [
+          "a2151",
+          "astm 02241",
+          "awwa c900",
+          "awwa c905",
+          "awwa c906",
+          "awwa c909",
+          "hdpe",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-4000-77",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "ASSEMBLY STEPS - SERIES 4000 TUF FLANGETM 1. Check the kit to ensure no parts are damaged or missing. Cut pipe to body is centered on the pipe and within the MJ socket. Using a the length required. Remove debris and excess paint from pipe end wrench, tighten the T-head bolts and nuts a few turns at a time in and flange face using a wire brush or rag. an alternating or star pattern. Maintain equal spacing or distance",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-4000",
+      "material": "PVC",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-4000-77.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 77,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "HDPE Pipe",
+          "PVC Pipe",
+          "Pipe",
+          "SERIES-4000"
+        ],
+        "intentTags": [
+          "awwa c900",
+          "awwa c906",
+          "awwa c909",
+          "fittings",
+          "hdpe",
+          "pipe",
+          "pvc",
+          "series 4000",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t-95-78",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "10.75-11.10 | 16.97, | 60 |g) Ts too xe 103 12 12.75-13.20 | 19.07 1369 | 25) 7 wo [T 95 [ 8 [ wx [130 | *SERIES 4000 TUF FLANGETM Pressure Ratings Size Ductile Pipe AWWA C900 AWWA C909 HDPE** AWWA C906",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "T-95",
+      "material": "HDPE",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-t-95-78.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 78,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C900",
+        "AWWA C906",
+        "AWWA C909"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "HDPE Pipe",
+          "Pipe",
+          "T-95"
+        ],
+        "intentTags": [
+          "awwa c900",
+          "awwa c906",
+          "awwa c909",
+          "fittings",
+          "hdpe",
+          "pipe",
+          "t 95",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-3000pp-80",
+      "name": "Repair Clamp",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "4\"-12\" Assembly 14\"-36\" Assembly SERIES 3000PP RESTRAINT DIMENSIONS AND WEIGHTS Series 3000PP For PVC = Series 3000PP For PVC Restraint Rods Quantity, Sizing and Torque Pipe With Ductile Pipe Pipe With IPS *A *B *C Max. . For Clamp Assembly Bolts (Torque WT",
+      "category": "Fittings",
+      "subcategory": "Repair Clamp",
+      "partNumber": "SERIES-3000PP",
+      "material": "PVC",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-3000pp-80.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 80,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "PVC Repair Clamp",
+          "Repair Clamp",
+          "SERIES-3000PP"
+        ],
+        "intentTags": [
+          "fittings",
+          "pvc",
+          "repair clamp",
+          "series 3000pp",
+          "tyler union"
+        ],
+        "confidence": 0.74
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-r18-82",
+      "name": "Repair Clamp",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "hex nuts consist of low-alloy high-strength steel and comply with head clamping bolts and nuts for restrainer assembly, NSF approved MJ or applicable requirements of ANSI/AWWA C111/A21.11. transition gasket, mechanical joint gland and restraint to fitting T-head bolts * System pressure rating *305 psi for DR14i, *235 psi for R18, *165 psi or connecting threaded rods with hex nuts. For use on water or wastewater for DR25. pipelines subject to hydrostatic pressure and tested in accordance with",
+      "category": "Fittings",
+      "subcategory": "Repair Clamp",
+      "partNumber": "R18",
+      "material": "Steel",
+      "pressureRating": "C111",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-r18-82.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 82,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02774",
+        "AWWA C111",
+        "AWWA C600"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "R18",
+          "Repair Clamp",
+          "Steel Repair Clamp"
+        ],
+        "intentTags": [
+          "astm 02774",
+          "awwa c111",
+          "awwa c600",
+          "fittings",
+          "pipe",
+          "r18",
+          "repair clamp",
+          "steel",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-dr25-82",
+      "name": "Repair Clamp",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "* System pressure rating *305 psi for DR14, *235 psi for DR18, *165 psi or wastewater pipelines subject to hydrostatic pressure, and tested in for DR25. *Derated if all T-head bolts provided cannot be installed. accordance with ASTM 02774 or AWWA C600. *Note: 10 deg and 12\" fittings ; oo, ; ; ; may have a single top/bottom restraining lug, contact Tyler Union for For easy identification, IPS pipe diameter clamps are grey and DI pipe . .",
+      "category": "Meters",
+      "subcategory": "Repair Clamp",
+      "partNumber": "DR25",
+      "material": "",
+      "pressureRating": "305 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-dr25-82.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 82,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-o72-98"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM 02774",
+        "AWWA C600"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "DR25",
+          "Repair Clamp"
+        ],
+        "intentTags": [
+          "astm 02774",
+          "awwa c600",
+          "dr25",
+          "fittings",
+          "meters",
+          "repair clamp",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-3000mj-83",
+      "name": "Figure 1 Figure 2 Figure 3 Figure 4 Figure 5 It It Installation Instruct",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "INSTALLATION INSTRUCTIONS FOR SIZES 14\"-36\" SERIES 3000MJ 1. Assemble the mechanical joint, installing gasket, gland and 4. Connect restrainer to fitting per Figure 4. Inserting the rods through T-head bolts per AWWA C600 standard, leave out the T-head bolt the restrainer ears (rod and 3 hex nuts provided for each ear), gland corresponding to the restrainer ears per Figure 1. and fitting bolt hole. Install one hex nut behind fitting bell, one hex",
+      "category": "Fittings",
+      "subcategory": "Figure 1 Figure 2 Figure 3 Figure 4 Figure 5 It It Installation Instruct",
+      "partNumber": "SERIES-3000MJ",
+      "material": "",
+      "pressureRating": "C600",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-3000mj-83.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 83,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C600"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Figure 1 Figure 2 Figure 3 Figure 4 Figure 5 It It Installation Instruct",
+          "Figure 1 Figure 2 Figure 3 Figure 4 It It Installation Instructions For",
+          "Installation Instructions For Sizes 14\"-36\" Series 3000Mj 1. Assemble Th",
+          "Installation Instructions For Sizes 4\"-12\" Series 3000Mj 1. Assemble The",
+          "It It Installation Instructions For Sizes 14\"-36\" Series 3000Mj 1. Assem",
+          "It It Installation Instructions For Sizes 4\"-12\" Series 3000Mj 1. Assemb",
+          "SERIES-3000MJ"
+        ],
+        "intentTags": [
+          "awwa c600",
+          "figure 1 figure 2 figure 3 figure 4 figure 5 it it installation instruct",
+          "figure 1 figure 2 figure 3 figure 4 it it installation instructions for",
+          "fittings",
+          "installation instructions for sizes 14 36 series 3000mj 1 assemble th",
+          "installation instructions for sizes 4 12 series 3000mj 1 assemble the",
+          "it it installation instructions for sizes 14 36 series 3000mj 1 assem",
+          "it it installation instructions for sizes 4 12 series 3000mj 1 assemb",
+          "series 3000mj",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-call-14-74-84",
+      "name": "4X5 Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size PipeO.D. Part# PipeO.D. _-~Part # Oty Size ty Size Torque Wt. | 4 | 480462527 | 450 | CALL OT 9.12 | tz | 600 | 2 | aax7 | 2 | 58x3%| ioontb | 8 Coe Se eS ee ee eel 9.05 462545 8.63 CALL 14.74 1.25 6.00 2 3/4X7 2 3/4X5 | 150 ft-lb",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "CALL-14.74",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [
+        "4X5",
+        "4X7",
+        "58x3"
+      ],
+      "dimensions": [
+        "4X5",
+        "4X7",
+        "58x3"
+      ],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-call-14-74-84.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 84,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "4X5 4X5 Pipe",
+          "4X5 Pipe",
+          "4X7 4X5 Pipe",
+          "4X7 Pipe",
+          "58 x 3 4X5 Pipe",
+          "58 x 3 Pipe",
+          "58x3 4X5 Pipe",
+          "58x3 Pipe",
+          "CALL-14.74",
+          "Pipe"
+        ],
+        "intentTags": [
+          "4x5",
+          "4x7",
+          "58x3",
+          "call 14 74",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.77
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-series-3000p0-85",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "INSTALLATION INSTRUCTIONS FOR SIZES 4\"-12\" SERIES 3000P0: 1. Figure 1, Push-On joint assembly per AWWA C600 - make sure the 3. Assemble restrainer per Figure 3, leaving sufficient threads on the pipe spigot is beveled, ensure the fitting gasket seat is clean and dry end of the T-head bolt to fully engage nut. prior to joint assembly. Insert the gasket into the fitting gasket Seat 4. Tighten the restrainer clamp assembly bolts on each side evenly to",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "SERIES-3000P0",
+      "material": "",
+      "pressureRating": "C600",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-series-3000p0-85.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 85,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C600"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "Repair Clamp",
+          "SERIES-3000P0"
+        ],
+        "intentTags": [
+          "awwa c600",
+          "fittings",
+          "pipe",
+          "repair clamp",
+          "series 3000p0",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-c27-86",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Sure Stop 350 Gasket Instant Joint Restraint Pipe Size Circumference Diameter Nominal Maximum Minimum Maximum Minimum ee 1: 7 Sa C27: XY OO WY\" CO",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "C27",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-c27-86.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 86,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "C27",
+          "Pipe"
+        ],
+        "intentTags": [
+          "c27",
+          "fittings",
+          "meters",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-a21-10-92",
+      "name": "Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Revised 2/2025 (Current revisions for the noted Standards apply) STANDARDS: ANSI/AWWA (110/A21.10, NFPA 13/24, 3 deg -12\" UL listed and approved (File - Tyler Union) MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. *Flanged fittings rated at 250 psi. Mechanical joints 2\"-24\" rated at 350 psi and 30 deg -48\" at 250 psi. *Note: With rubber annular",
+      "category": "Fittings",
+      "subcategory": "Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar",
+      "partNumber": "A21.10",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-a21-10-92.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 92,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "A21.10",
+          "Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar",
+          "ductile Revised 2/2025 (Current Revisions For The Noted Standards Apply) Standar"
+        ],
+        "intentTags": [
+          "a21 10",
+          "astm a536",
+          "ductile iron",
+          "fittings",
+          "revised 2 2025 current revisions for the noted standards apply standar",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-nfpa-13-24-92",
+      "name": "Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STANDARDS: ANSI/AWWA (110/A21.10, NFPA 13/24, 3 deg -12\" UL listed and approved (File - Tyler Union) MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. *Flanged fittings rated at 250 psi. Mechanical joints 2\"-24\" rated at 350 psi and 30 deg -48\" at 250 psi. *Note: With rubber annular PRESSURE RATING: ring flange gasket, 2\"-24\" Flanged fittings can be rated at 350 psi. Note: Wyes over 12 deg are not pressure rated. Contact Tyler",
+      "category": "Fittings",
+      "subcategory": "Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+      "partNumber": "NFPA-13/24",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-nfpa-13-24-92.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 92,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASME B16",
+        "ASTM A536",
+        "AWWA C110",
+        "AWWA C115"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "28U - Ansi/Awwa C110/A21.10 C110 Flange Revised 2/2025 (Current Revision",
+          "NFPA-13/24",
+          "Revised 02/2025 (Current Revisions For The Noted Standards Apply) Standa",
+          "Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+          "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, 3 Deg -12\" Ul",
+          "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/Awwa C115",
+          "Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1. Material: Cast",
+          "_ Sizes: Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/",
+          "ductile 28U - Ansi/Awwa C110/A21.10 C110 Flange Revised 2/2025 (Current Revision",
+          "ductile Revised 02/2025 (Current Revisions For The Noted Standards Apply) Standa",
+          "ductile Standards: Ansi/Awwa (110/A21.10, Nfpa 13/24, 3 Deg -12\" Ul Listed And A",
+          "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, 3 Deg -12\" Ul",
+          "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/Awwa C115",
+          "ductile Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1. Material: Cast",
+          "ductile _ Sizes: Standards: Ansi/Awwa C110/A21.10, Nfpa 13/24, Asme B16.1, Ansi/"
+        ],
+        "intentTags": [
+          "28u ansi awwa c110 a21 10 c110 flange revised 2 2025 current revision",
+          "asme b16",
+          "astm a536",
+          "awwa c110",
+          "awwa c115",
+          "ductile iron",
+          "fittings",
+          "nfpa 13 24",
+          "revised 02 2025 current revisions for the noted standards apply standa",
+          "sizes standards ansi awwa c110 a21 10 nfpa 13 24 asme b16 1 ansi",
+          "standards ansi awwa 110 a21 10 nfpa 13 24 3 deg 12 ul listed and a",
+          "standards ansi awwa c110 a21 10 nfpa 13 24 asme b16 1 3 deg 12 ul",
+          "standards ansi awwa c110 a21 10 nfpa 13 24 asme b16 1 ansi awwa c115",
+          "standards ansi awwa c110 a21 10 nfpa 13 24 asme b16 1 material cast",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-mh16439-92",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "PRESSURE RATING: *Note: With rubber annular ring flange gasket, 2\"-24\" Flanged fittings can be rated at 350 psi. Note: Wyes over 12\" are not pres- sure rated. Contact Tyler Union for rating in your application. DEFLECTION: Joint deflection 5 deg max for 2\"-12\" and 3 deg max for 14 deg - 48\". Reduces by 50% at nominal pipe & fitting diameters. NSF-61 & NSF372: Meets all requirements, including Annex G, Tyler Union's Underwriters Laboratory listing MH16439.",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "MH16439",
+      "material": "Rubber",
+      "pressureRating": "350 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-mh16439-92.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 92,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536",
+        "ASTM D2000",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "AWWA C153",
+        "NSF372"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Annular Ring Flange Gasket, 2'-24\" Flanged Fittings Can Be Rated At 350",
+          "Deflection: Deflection Is Not Recommended. Gaskets: Sbr Mechanical Joint",
+          "Gaskets: Sbr Mechanical Joint And Split Gaskets Are Per Astm D2000 - Aa",
+          "MH16439",
+          "Pipe",
+          "Rubber Pipe",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "annular ring flange gasket 2 24 flanged fittings can be rated at 350",
+          "astm a536",
+          "astm d2000",
+          "awwa c104",
+          "awwa c110",
+          "awwa c111",
+          "awwa c153",
+          "deflection deflection is not recommended gaskets sbr mechanical joint",
+          "ductile iron",
+          "fittings",
+          "gaskets sbr mechanical joint and split gaskets are per astm d2000 aa",
+          "mh16439",
+          "nsf372",
+          "pipe",
+          "products",
+          "rubber",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-nfpa13-24-93",
+      "name": "Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STANDARDS: ANSI/AWWA C153/A21.53, NFPA13/24, 3 deg -16\" UL and 3 deg -10\" FM listed & approved (File - Tyler Union). MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. *Flanged fittings rated at 250 psi. Mechanical joints 2\"-24\" rated at 350 psi and 30 deg -48\" at 250 psi and 54 deg -64\" at 150 psi. PRESSURE RATING: *Note: With rubber annular ring flange gasket, 2\"-24\" Flanged fittings can be rated at 350 psi. Note: Wyes over 12\" are not pres-",
+      "category": "Fittings",
+      "subcategory": "Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+      "partNumber": "NFPA13/24",
+      "material": "Ductile Iron",
+      "pressureRating": "C153",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-nfpa13-24-93.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 93,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536",
+        "AWWA C153"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "NFPA13/24",
+          "Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+          "Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed & Approve",
+          "Standards: Ansi/Awwa C153/A21.53, Nfpa13/24, 3 Deg -16\" Ul And 3 Deg -10",
+          "ductile Sizes: 2\"-64\" (2\" Not Included In Ansi/Awwa C153 Standard). Standards: A",
+          "ductile Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed & Approve",
+          "ductile Standards: Ansi/Awwa C153/A21.53, Nfpa13/24, 3 Deg -16\" Ul And 3 Deg -10"
+        ],
+        "intentTags": [
+          "astm a536",
+          "awwa c153",
+          "ductile iron",
+          "fittings",
+          "nfpa13 24",
+          "sizes 2 64 2 not included in ansi awwa c153 standard standards a",
+          "standards ansi awwa c 153 a21 53 nfpa13 24 4 12 ul listed approve",
+          "standards ansi awwa c153 a21 53 nfpa13 24 3 deg 16 ul and 3 deg 10",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-and-c900-94",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "PRODUCT SUBMITTAL Domestic FOR DUCTILE IRON, CAST IRON AND C900 PVC Revised 2/2025 (Current revisions for the noted Standards apply) SIZES: 6\"-12\" PVC/ductile pipe per ANSI/AWWA C900 or C151 and cast iron pipe as provided. Comes with 4 deg -12\" side flanged outlet & 3/4\"",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "AND-C900",
+      "material": "Ductile Iron",
+      "pressureRating": "C900",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-and-c900-94.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 94,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C900"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "AND-C900",
+          "Pipe",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "and c900",
+          "awwa c900",
+          "ductile iron",
+          "fittings",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-sp-60-94",
+      "name": "Mechanical Joint Sleeve",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "STANDARDS: iron Mechanical Joint Tapping Sleeves are produced in accordance with Tyler Union manufacturer's standard. *Note: Recess dimensions are per manufacturer's standardization society standard practice SP-60. Meets the requirements of MSS SP-111. MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. PRESSURE RATING: Rated at 250 psi.",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Sleeve",
+      "partNumber": "SP-60",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-sp-60-94.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 94,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Mechanical Joint Sleeve",
+          "SP-60",
+          "ductile Mechanical Joint Sleeve"
+        ],
+        "intentTags": [
+          "astm a536",
+          "ductile iron",
+          "fittings",
+          "mechanical joint sleeve",
+          "sp 60",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-a21-4-94",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "NSF-61 & NSF372: Meets all requirements, including Annex G, Tyler Union's Underwriters Laboratory listing MH16439. ASPHALT COATING: Per ANSI/AWWA (104/A21.4 and ANSI/AWWA C153/A21.53. CEMENT LINING: Tapping Sleeves are unlined to ensure they fit over the pipe being tapped. FLANGE: ASME/ANSI B16.1, Class 125.",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "A21.4",
+      "material": "",
+      "pressureRating": "C153",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-a21-4-94.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 94,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ANSI B16",
+        "AWWA C153",
+        "NSF372"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "A21.4",
+          "Pipe"
+        ],
+        "intentTags": [
+          "a21 4",
+          "ansi b16",
+          "awwa c153",
+          "fittings",
+          "nsf372",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-a21-53-95",
+      "name": "_ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "_ SIZES: STANDARDS: ANSI/AWWA C(153/A21.53, NFPA13/24, 4\"-12\" UL listed & approved (File - Tyler Union). MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. Union-Tite/Push-on Joints 4 deg -24\" rated at 350 psi. *Flanged fittings rated at 250 psi. *Note: With rubber annular ring flange",
+      "category": "Fittings",
+      "subcategory": "_ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed",
+      "partNumber": "A21.53",
+      "material": "Ductile Iron",
+      "pressureRating": "350 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-a21-53-95.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 95,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "A21.53",
+          "_ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed",
+          "ductile _ Sizes: Standards: Ansi/Awwa C(153/A21.53, Nfpa13/24, 4\"-12\" Ul Listed"
+        ],
+        "intentTags": [
+          "a21 53",
+          "astm a536",
+          "ductile iron",
+          "fittings",
+          "sizes standards ansi awwa c 153 a21 53 nfpa13 24 4 12 ul listed",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-n140-1211-96",
+      "name": "Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "MATERIAL: Cast of ASTM A536 qualified ductile iron. Date code is cast on and required for traceability. PRESSURE RATING: Flanged fittings *2\"-48\" rated at 250 psi. 54 deg -64\" rated at 150 psi. DEFLECTION: Deflection is not recommended for flange joint due to the rigidity of the joint. COATING: Asphaltic or primer per ANSI/AWWA C104/A21.4. Standard primer is Tnemec Pata Pox N140-1211. Contact Tyler Union for",
+      "category": "Fittings",
+      "subcategory": "Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+      "partNumber": "N140-1211",
+      "material": "Ductile Iron",
+      "pressureRating": "250 psi",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 96,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A536",
+        "AWWA C104",
+        "AWWA C110",
+        "AWWA C111",
+        "NSF372"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Coating: Tnemec Pota Pox N140-1211. Ansi/Awwa C110/A21.10 And Ansi/Awwa",
+          "Deflection: Deflection Is Not Recommended For Flange Joint Due To The Ri",
+          "Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+          "N140-1211",
+          "Nsf-61 & Nsf372: Meets All Requirements, Including Annex G, Tyler Union'",
+          "Pipe",
+          "Pressure Rating: Flanged Fittings *2\"-48\" Rated At 250 Psi. 54 Deg -64\"",
+          "Steel Coating: Tnemec Pota Pox N140-1211. Ansi/Awwa C110/A21.10 And Ansi/Awwa",
+          "Steel Nsf-61 & Nsf372: Meets All Requirements, Including Annex G, Tyler Union'",
+          "ductile Material: Cast Of Astm A536 Qualified Ductile Iron. Date Code Is Cast On",
+          "ductile Pipe"
+        ],
+        "intentTags": [
+          "astm a536",
+          "awwa c104",
+          "awwa c110",
+          "awwa c111",
+          "coating tnemec pota pox n140 1211 ansi awwa c110 a21 10 and ansi awwa",
+          "deflection deflection is not recommended for flange joint due to the ri",
+          "ductile iron",
+          "fittings",
+          "material cast of astm a536 qualified ductile iron date code is cast on",
+          "n140 1211",
+          "nsf 61 nsf372 meets all requirements including annex g tyler union",
+          "nsf372",
+          "pipe",
+          "pressure rating flanged fittings 2 48 rated at 250 psi 54 deg 64",
+          "steel",
+          "tyler union"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-t6500-96",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "Size Diameter Flange B.C. Flange Flange Thread Bolt Hole Bolt Qty. (In.} DI Pipe 0.D. Diamater Thickness T Height C Length TL Diameter Size Bolts 2 ey A 7 2 OTe [3 T6500 5 tex re [4",
+      "category": "Fittings",
+      "subcategory": "Pipe",
+      "partNumber": "T6500",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 96,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Pipe",
+          "T6500"
+        ],
+        "intentTags": [
+          "fittings",
+          "meters",
+          "pipe",
+          "t6500",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-mj-80-90-97",
+      "name": "Flange Adapter",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "with the small side of the MJ gasket facing the flange side of the torque of 60 ft-lb for 3\" and 90 ft-lb far 4\"-12\". adapter flange. . . 5. Snug set screws evenly, alternating 180 deg , tighten set screws to 2. Place the pipe end against the flange to be joined and slip the MJ 80-90 ft-lb.",
+      "category": "Fittings",
+      "subcategory": "Flange Adapter",
+      "partNumber": "MJ-80-90",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-mj-80-90-97.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 97,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "Flange Adapter",
+          "MJ-80-90",
+          "Pipe"
+        ],
+        "intentTags": [
+          "fittings",
+          "flange adapter",
+          "mj 80 90",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-o72-98",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "(In.} DI Pipe 0.0. Diameter T Diameter Size Bolts 2 XX 7 OY 2 Pa co Tere Ta 4 Fs 0 AX) O72",
+      "category": "Meters",
+      "subcategory": "Pipe",
+      "partNumber": "O72",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-o72-98.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 98,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr25-82"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "O72",
+          "Pipe"
+        ],
+        "intentTags": [
+          "meters",
+          "o72",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-x-45-100",
+      "name": "Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "FASTENERS: High-strength low-alloy weathering steel per ANSI/AWWA C111/A21.11 and ASTM A242. - F ~ A;< B ity E (CO) i,\" X 45 deg Chamfer",
+      "category": "Fittings",
+      "subcategory": "Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+      "partNumber": "X-45",
+      "material": "Steel",
+      "pressureRating": "C111",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-x-45-100.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 100,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "ASTM A242",
+        "AWWA C111"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+          "Steel Fasteners: High-Strength Low-Alloy Weathering Steel Per Ansi/Awwa C111/A",
+          "X-45"
+        ],
+        "intentTags": [
+          "astm a242",
+          "awwa c111",
+          "fasteners high strength low alloy weathering steel per ansi awwa c111 a",
+          "fittings",
+          "steel",
+          "tyler union",
+          "x 45"
+        ],
+        "confidence": 0.87
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-unc2a-100",
+      "name": "5. If Threads Are Rolled, The Body Diameter May Be Reduced To The Approx",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "5. If threads are rolled, the body diameter may be reduced to the approximate pitch diameter of the thread. Note: Tolerance +3/-0 thread. Note: Number of threads per inch - coarse-thread series (ANSI/ASME B1.1), class 2A, external fit UNC2A and class 2B, UNC2B (ANSI/ASME B1.2). (3) If seal coat paint is used during field repair, allow a cure time of 48 hours after the seal coat is applied before placing fitting back in service.",
+      "category": "Fittings",
+      "subcategory": "5. If Threads Are Rolled, The Body Diameter May Be Reduced To The Approx",
+      "partNumber": "UNC2A",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-unc2a-100.png",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 100,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "5. If Threads Are Rolled, The Body Diameter May Be Reduced To The Approx",
+          "UNC2A"
+        ],
+        "intentTags": [
+          "5 if threads are rolled the body diameter may be reduced to the approx",
+          "fittings",
+          "tyler union",
+          "unc2a"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-c111-a21-11-12-102",
+      "name": "Mechanical Joint Sleeve",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "GASKET TYPES OFFERED: (4) Mechanical and Push-on Joint Transition (5) Push-on Restraining (6) Mechanical Joint Armor Tip Conductivity (7) Compact tapping Sleeve NOTE: Unless other wise requested by the purchaser upon order placement, all gaskets provided will be of our standard SBR material. MECHANICAL JOINT GASKETS/ANSI/AWWA C111/A21.11-12/*MJ TRU-LOCK GASKETS 30\"-48\" INCH",
+      "category": "Fittings",
+      "subcategory": "Mechanical Joint Sleeve",
+      "partNumber": "C111/A21.11-12",
+      "material": "",
+      "pressureRating": "C111",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-c111-a21-11-12-102.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 102,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-b16-1-94",
+        "tyler-union-bio4-2",
+        "tyler-union-flare-90-32",
+        "tyler-union-gland-k1-92",
+        "tyler-union-t-t1-7"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [
+        "AWWA C111"
+      ],
+      "futureAiMetadata": {
+        "aliases": [
+          "C111/A21.11-12",
+          "Mechanical Joint Sleeve",
+          "Pipe"
+        ],
+        "intentTags": [
+          "awwa c111",
+          "c111 a21 11 12",
+          "fittings",
+          "mechanical joint sleeve",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.8
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    },
+    {
+      "id": "tyler-union-f-28-102",
+      "name": "Pipe",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "description": "--- F 28 deg 3\" - 24\" ~ - 20 deg 30\" . 64\" ** MECHANICAL JOINT TRANSITION GASKET DIMENSIONS IN INCHES Pipe Size A B c D E F G",
+      "category": "Pipe",
+      "subcategory": "Pipe",
+      "partNumber": "F-28",
+      "material": "",
+      "pressureRating": "",
+      "availableSizes": [],
+      "dimensions": [],
+      "weight": "",
+      "downloads": [],
+      "image": "assets/images/products/tyler-union-f-28-102.jpeg",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2",
+      "catalog": "tyler-union-waterworks-catalog-2",
+      "catalogPage": 102,
+      "specificationData": {},
+      "installationNotes": [],
+      "relatedProducts": [
+        "tyler-union-dr-41-81",
+        "tyler-union-j-k2-57",
+        "tyler-union-l-l1-78",
+        "tyler-union-pvc0-d2241-65",
+        "tyler-union-series-1000s-62"
+      ],
+      "compatibleProducts": [],
+      "crossReferences": [],
+      "futureMunicipalStandards": [],
+      "futureAiMetadata": {
+        "aliases": [
+          "F-28",
+          "Pipe"
+        ],
+        "intentTags": [
+          "f 28",
+          "pipe",
+          "tyler union"
+        ],
+        "confidence": 0.67
+      },
+      "source": "Knowledge Hub Builder",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    }
+  ]
+}

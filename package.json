@@ -1,0 +1,27 @@
+{
+  "name": "waterworks-hub",
+  "version": "0.8.0",
+  "private": true,
+  "description": "WaterWorks Hub Alpha 0.8 enterprise catalog import engine, product extraction, knowledge hub, search, and workflow platform foundation.",
+  "main": "index.html",
+  "homepage": "./",
+  "license": "UNLICENSED",
+  "keywords": [
+    "waterworks",
+    "catalog-import",
+    "knowledge-center",
+    "enterprise-saas",
+    "vanilla-javascript"
+  ],
+  "waterworksHub": {
+    "release": "Alpha 0.8",
+    "desktopTitle": "WaterWorks Hub",
+    "futureTargets": [
+      "web",
+      "electron",
+      "windows-store",
+      "cloud",
+      "mobile"
+    ]
+  }
+}

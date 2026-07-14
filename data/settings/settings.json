@@ -1,0 +1,16 @@
+{
+  "schema": "waterworks.settings.v1",
+  "workspace": {
+    "name": "Acme Construction Co.",
+    "region": "Mountain West",
+    "knowledgeMode": "Local indexed knowledge",
+    "githubPagesCompatible": true,
+    "liveServerCompatible": true
+  },
+  "services": {
+    "ocr": "placeholder",
+    "ai": "local knowledge responses",
+    "pricing": "placeholder",
+    "inventory": "placeholder"
+  }
+}

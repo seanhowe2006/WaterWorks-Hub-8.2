@@ -1,0 +1,8 @@
+{
+  "schema": "waterworks.favorites.v1",
+  "records": [
+    { "type": "product", "id": "v-gate-rw-08", "label": "8 in resilient wedge gate valve" },
+    { "type": "catalog", "id": "mueller-waterworks-2026", "label": "Mueller Waterworks Catalog" },
+    { "type": "manufacturer", "id": "tyler-union", "label": "Tyler Union" }
+  ]
+}

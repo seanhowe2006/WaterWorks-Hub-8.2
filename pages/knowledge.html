@@ -1,0 +1,88 @@
+<section class="knowledge-center-page page-section" data-page="knowledge">
+  <section class="knowledge-hero glass-panel">
+    <div>
+      <span class="eyebrow">Administrator Only</span>
+      <h1>Knowledge Center</h1>
+      <p>Catalog extraction, product creation, global knowledge publishing, duplicate review, manufacturer libraries, and searchable technical documentation.</p>
+    </div>
+    <div class="knowledge-identity-card">
+      <span class="square-icon" data-icon="shield"></span>
+      <div>
+        <strong id="knowledgeActiveUser">Platform Administrator</strong>
+        <small id="knowledgeActiveOrg">Acme Construction Co. - Enterprise</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledgeStats" class="knowledge-stat-grid"></section>
+
+  <section class="knowledge-center-shell">
+    <aside class="knowledge-admin-nav glass-panel" aria-label="Knowledge Center sections">
+      <button class="is-active" data-knowledge-tab="imports"><span data-icon="upload"></span><strong>Knowledge Pipeline</strong><small>Upload, extract, and publish</small></button>
+      <button data-knowledge-tab="library"><span data-icon="archive"></span><strong>Catalog Library</strong><small>Approved global records</small></button>
+      <button data-knowledge-tab="manufacturers"><span data-icon="factory"></span><strong>Manufacturer Library</strong><small>Shared source network</small></button>
+      <button data-knowledge-tab="products"><span data-icon="package"></span><strong>Product Explorer</strong><small>Imported product records</small></button>
+      <button data-knowledge-tab="documents"><span data-icon="file-text"></span><strong>Document Libraries</strong><small>Specs and manuals</small></button>
+      <button data-knowledge-tab="review"><span data-icon="file-check"></span><strong>Review Queue</strong><small>Approve and resolve conflicts</small></button>
+      <button data-knowledge-tab="history"><span data-icon="clock"></span><strong>Import History</strong><small>Logs and revisions</small></button>
+    </aside>
+
+    <main class="knowledge-admin-main">
+      <section class="knowledge-panel is-active" data-knowledge-panel="imports">
+        <div class="knowledge-panel-header">
+          <div><span class="eyebrow">Knowledge Pipeline</span><h2>Catalog Import Pipeline</h2></div>
+          <div class="chip-row"><span>PDF</span><span>CSV</span><span>XLSX</span><span>JSON</span><span>XML</span><span>TXT</span></div>
+        </div>
+        <div id="knowledgeDropzone" class="knowledge-dropzone" tabindex="0">
+          <input id="knowledgeFileInput" type="file" multiple accept=".pdf,.csv,.xlsx,.json,.xml,.txt" hidden>
+          <span data-icon="upload"></span>
+          <strong>Drop catalogs and technical documents here</strong>
+          <small>The import engine preserves the original file, extracts searchable text and table signals, creates real product records, and flags scanned PDFs that require OCR.</small>
+          <button class="primary-button" type="button" data-action="knowledge-browse-files"><span data-icon="plus"></span> Select Files</button>
+        </div>
+        <div class="knowledge-toolbar glass-panel">
+          <label class="large-search"><span data-icon="search"></span><input id="knowledgeUploadSearch" type="search" placeholder="Search uploads, status, file names, formats..."></label>
+          <button class="secondary-button" type="button" data-action="knowledge-refresh"><span data-icon="refresh-cw"></span> Refresh</button>
+        </div>
+        <div id="knowledgeUploadQueue" class="import-queue"></div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="library">
+        <div class="knowledge-panel-header"><div><span class="eyebrow">Shared Global Database</span><h2>Catalog Library</h2></div></div>
+        <div id="knowledgeCatalogLibrary" class="knowledge-table-wrap"></div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="manufacturers">
+        <div class="knowledge-panel-header"><div><span class="eyebrow">Shared Manufacturer Data</span><h2>Manufacturer Library</h2></div></div>
+        <div id="knowledgeManufacturerLibrary" class="knowledge-card-grid"></div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="products">
+        <div class="knowledge-panel-header">
+          <div><span class="eyebrow">Imported Products</span><h2>Product Explorer</h2></div>
+          <label class="mini-search"><span data-icon="search"></span><input id="knowledgeProductSearch" type="search" placeholder="Search imported products"></label>
+        </div>
+        <div id="knowledgeProductExplorer" class="product-results"></div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="documents">
+        <div class="knowledge-panel-header"><div><span class="eyebrow">Technical Documents</span><h2>Spec Sheets and Manuals</h2></div></div>
+        <div class="knowledge-document-layout">
+          <article class="glass-panel"><div class="card-heading"><span><small>Spec Sheet Library</small><strong>Approved Specifications</strong></span></div><div id="knowledgeSpecSheetLibrary" class="knowledge-list"></div></article>
+          <article class="glass-panel"><div class="card-heading"><span><small>Technical Document Library</small><strong>Manuals and Guides</strong></span></div><div id="knowledgeDocumentLibrary" class="knowledge-list"></div></article>
+        </div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="review">
+        <div class="knowledge-panel-header"><div><span class="eyebrow">Governance</span><h2>Review Queue</h2></div></div>
+        <div id="knowledgeReviewQueue" class="review-queue"></div>
+      </section>
+
+      <section class="knowledge-panel" data-knowledge-panel="history">
+        <div class="knowledge-panel-header"><div><span class="eyebrow">Audit Trail</span><h2>Import History</h2></div></div>
+        <div id="knowledgeImportHistory" class="import-history"></div>
+        <div class="glass-panel import-log-panel"><div class="card-heading"><span><small>Processing Logs</small><strong>Import Logs</strong></span></div><div id="knowledgeImportLogs" class="import-logs"></div></div>
+      </section>
+    </main>
+  </section>
+</section>

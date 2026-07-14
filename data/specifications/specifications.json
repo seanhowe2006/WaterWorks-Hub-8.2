@@ -1,0 +1,215 @@
+{
+  "schema": "waterworks.specifications.v1",
+  "records": [
+    {
+      "id": "spec-331100",
+      "name": "33 11 00 Water Utility Distribution Piping",
+      "owner": "MasterSpec",
+      "status": "Draft-ready",
+      "sections": [
+        "Pipe",
+        "Fittings",
+        "Joint restraint",
+        "Tracer wire"
+      ],
+      "linkedProducts": [
+        "p-c900-08",
+        "p-dip-350-08",
+        "f-mj-tee-08x06"
+      ]
+    },
+    {
+      "id": "spec-331216",
+      "name": "33 12 16 Water Utility Distribution Valves",
+      "owner": "MasterSpec",
+      "status": "Draft-ready",
+      "sections": [
+        "Gate valves",
+        "Butterfly valves",
+        "Valve boxes"
+      ],
+      "linkedProducts": [
+        "v-gate-rw-08",
+        "v-butterfly-12",
+        "valve-box-562s"
+      ]
+    },
+    {
+      "id": "spec-334100",
+      "name": "33 41 00 Storm Utility Drainage Piping",
+      "owner": "MasterSpec",
+      "status": "Indexed",
+      "sections": [
+        "HDPE storm pipe",
+        "Drainage structures",
+        "Installation"
+      ],
+      "linkedProducts": [
+        "storm-ads-n12-18",
+        "storm-catch-basin-24"
+      ]
+    },
+    {
+      "id": "ansi-b16",
+      "name": "ANSI B16",
+      "owner": "ANSI",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c153",
+      "name": "AWWA C153",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c110",
+      "name": "AWWA C110",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-a242",
+      "name": "ASTM A242",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-a536",
+      "name": "ASTM A536",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c104",
+      "name": "AWWA C104",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c111",
+      "name": "AWWA C111",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c900",
+      "name": "AWWA C900",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-m44",
+      "name": "AWWA M44",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "ansi-304",
+      "name": "ANSI 304",
+      "owner": "ANSI",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "ansi-316",
+      "name": "ANSI 316",
+      "owner": "ANSI",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c151",
+      "name": "AWWA C151",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-02241",
+      "name": "ASTM 02241",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-d2241",
+      "name": "ASTM D2241",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-02774",
+      "name": "ASTM 02774",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c600",
+      "name": "AWWA C600",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c906",
+      "name": "AWWA C906",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c909",
+      "name": "AWWA C909",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c905",
+      "name": "AWWA C905",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "asme-b16",
+      "name": "ASME B16",
+      "owner": "ASME",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "awwa-c115",
+      "name": "AWWA C115",
+      "owner": "AWWA",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "astm-d2000",
+      "name": "ASTM D2000",
+      "owner": "ASTM",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    },
+    {
+      "id": "nsf372",
+      "name": "NSF372",
+      "owner": "NSF372",
+      "status": "Imported",
+      "catalogId": "tyler-union-tyler-union-waterworks-catalog-2"
+    }
+  ],
+  "updatedAt": "2026-07-14T16:19:11.065701+00:00"
+}

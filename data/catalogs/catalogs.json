@@ -1,0 +1,252 @@
+{
+  "schema": "waterworks.catalogs.v1",
+  "updatedAt": "2026-07-14T16:19:11.051515+00:00",
+  "records": [
+    {
+      "id": "mueller-waterworks-2026",
+      "title": "Mueller Waterworks Catalog",
+      "manufacturerId": "mueller",
+      "manufacturer": "Mueller",
+      "category": "Valves and Hydrants",
+      "version": "2026.1",
+      "status": "Indexed",
+      "lastUpdated": "2026-06-18",
+      "pageCount": 184,
+      "productCount": 1,
+      "favorite": true,
+      "downloads": [
+        "catalogs/mueller-waterworks-2026.json"
+      ],
+      "recentPages": [
+        12,
+        88,
+        134
+      ],
+      "bookmarks": [
+        {
+          "page": 88,
+          "label": "Resilient wedge gate valves"
+        },
+        {
+          "page": 134,
+          "label": "Super Centurion hydrants"
+        }
+      ],
+      "versionHistory": [
+        {
+          "version": "2026.1",
+          "date": "2026-06-18",
+          "note": "Hydrant and valve sheets refreshed"
+        },
+        {
+          "version": "2025.4",
+          "date": "2025-11-03",
+          "note": "Pricing references removed for portal use"
+        }
+      ],
+      "ocrStatus": "Ready for future OCR",
+      "metadata": {
+        "sourceType": "PDF",
+        "owner": "Catalog Operations",
+        "confidence": 0.97
+      }
+    },
+    {
+      "id": "ads-stormwater-2026",
+      "title": "ADS Stormwater Management Catalog",
+      "manufacturerId": "ads",
+      "manufacturer": "ADS",
+      "category": "Storm",
+      "version": "2026.2",
+      "status": "Indexed",
+      "lastUpdated": "2026-05-09",
+      "pageCount": 220,
+      "productCount": 1,
+      "favorite": true,
+      "downloads": [
+        "catalogs/ads-stormwater-2026.json"
+      ],
+      "recentPages": [
+        9,
+        27,
+        113
+      ],
+      "bookmarks": [
+        {
+          "page": 27,
+          "label": "N-12 pipe"
+        },
+        {
+          "page": 113,
+          "label": "Drain basins"
+        }
+      ],
+      "versionHistory": [
+        {
+          "version": "2026.2",
+          "date": "2026-05-09",
+          "note": "Stormwater chambers updated"
+        },
+        {
+          "version": "2025.6",
+          "date": "2025-08-22",
+          "note": "N-12 details refreshed"
+        }
+      ],
+      "ocrStatus": "Ready for future OCR",
+      "metadata": {
+        "sourceType": "PDF",
+        "owner": "Stormwater Team",
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "tyler-union-compact-fittings-2026",
+      "title": "Tyler Union Compact Fittings Catalog",
+      "manufacturerId": "tyler-union",
+      "manufacturer": "Tyler Union",
+      "category": "Fittings",
+      "version": "2026.1",
+      "status": "Indexed",
+      "lastUpdated": "2026-04-14",
+      "pageCount": 96,
+      "productCount": 1,
+      "favorite": false,
+      "downloads": [
+        "catalogs/tyler-union-compact-fittings-2026.json"
+      ],
+      "recentPages": [
+        22,
+        42,
+        46
+      ],
+      "bookmarks": [
+        {
+          "page": 42,
+          "label": "MJ tees"
+        },
+        {
+          "page": 46,
+          "label": "MJ bends"
+        }
+      ],
+      "versionHistory": [
+        {
+          "version": "2026.1",
+          "date": "2026-04-14",
+          "note": "Compact fitting pressure tables updated"
+        }
+      ],
+      "ocrStatus": "Queued for OCR enhancement",
+      "metadata": {
+        "sourceType": "PDF",
+        "owner": "Fittings Team",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "romac-repair-products-2026",
+      "title": "Romac Repair Products Catalog",
+      "manufacturerId": "romac",
+      "manufacturer": "Romac",
+      "category": "Repair",
+      "version": "2026.1",
+      "status": "Indexed",
+      "lastUpdated": "2026-03-28",
+      "pageCount": 142,
+      "productCount": 1,
+      "favorite": false,
+      "downloads": [
+        "catalogs/romac-repair-products-2026.json"
+      ],
+      "recentPages": [
+        17,
+        64,
+        72
+      ],
+      "bookmarks": [
+        {
+          "page": 64,
+          "label": "Stainless repair clamps"
+        },
+        {
+          "page": 72,
+          "label": "Wide range couplings"
+        }
+      ],
+      "versionHistory": [
+        {
+          "version": "2026.1",
+          "date": "2026-03-28",
+          "note": "OD chart normalized"
+        }
+      ],
+      "ocrStatus": "Ready for future OCR",
+      "metadata": {
+        "sourceType": "PDF",
+        "owner": "Repair Team",
+        "confidence": 0.94
+      }
+    },
+    {
+      "id": "jm-eagle-pressure-pipe-2026",
+      "title": "JM Eagle Pressure Pipe Catalog",
+      "manufacturerId": "jm-eagle",
+      "manufacturer": "JM Eagle",
+      "category": "Pipe",
+      "version": "2026.1",
+      "status": "Indexed",
+      "lastUpdated": "2026-02-20",
+      "pageCount": 118,
+      "productCount": 1,
+      "favorite": false,
+      "downloads": [
+        "catalogs/jm-eagle-pressure-pipe-2026.json"
+      ],
+      "recentPages": [
+        18,
+        39,
+        73
+      ],
+      "bookmarks": [
+        {
+          "page": 18,
+          "label": "C900 DR18"
+        },
+        {
+          "page": 39,
+          "label": "HDPE pressure pipe"
+        }
+      ],
+      "versionHistory": [
+        {
+          "version": "2026.1",
+          "date": "2026-02-20",
+          "note": "C900 pressure tables refreshed"
+        }
+      ],
+      "ocrStatus": "Ready for future OCR",
+      "metadata": {
+        "sourceType": "PDF",
+        "owner": "Pipe Team",
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "tyler-union-tyler-union-waterworks-catalog-2",
+      "title": "tyler-union-waterworks-catalog-2",
+      "manufacturer": "Tyler Union",
+      "manufacturerId": "tyler-union",
+      "category": "Fittings",
+      "version": "",
+      "status": "Imported by Knowledge Hub Builder",
+      "ocrStatus": "Text extracted",
+      "pageCount": 109,
+      "productCount": 77,
+      "tablesFound": 625,
+      "imagesFound": 159,
+      "lastUpdated": "2026-07-14T16:19:10.659961+00:00",
+      "sourceFile": "C:\\Users\\ABK0148\\Downloads\\tyler-union-waterworks-catalog-2.pdf"
+    }
+  ]
+}

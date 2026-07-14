@@ -1,0 +1,10 @@
+{
+  "schema": "waterworks.notifications.v1",
+  "updatedAt": "2026-07-10T00:00:00-06:00",
+  "records": [
+    { "id": "notif-crossref", "title": "Cross references updated", "body": "8 product equivalencies were refreshed with catalog source pages.", "type": "Cross References", "time": "12 min ago", "read": false, "icon": "shuffle" },
+    { "id": "notif-supplier", "title": "Supplier intelligence ready", "body": "4 supplier branches are now mapped to product workflows.", "type": "Suppliers", "time": "28 min ago", "read": false, "icon": "factory" },
+    { "id": "notif-standards", "title": "Municipal standards indexed", "body": "Lehi, Provo, and Denver records are available for product review.", "type": "Municipal", "time": "1h ago", "read": true, "icon": "book-open" },
+    { "id": "notif-brain", "title": "AI workflow memory", "body": "Recent prompts can now carry selected product context.", "type": "WaterWorks Hub AI", "time": "2h ago", "read": true, "icon": "sparkles" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "waterworks.standards.v1",
+  "records": [
+    { "id": "std-awwa-c151", "name": "AWWA C151", "owner": "AWWA", "topic": "Ductile-iron pipe, centrifugally cast", "status": "Indexed", "revision": "Current placeholder", "relatedProducts": ["p-dip-350-08", "p-dip-350-06"] },
+    { "id": "std-awwa-c153", "name": "AWWA C153", "owner": "AWWA", "topic": "Compact ductile-iron fittings", "status": "Indexed", "revision": "Current placeholder", "relatedProducts": ["f-mj-tee-08x06", "f-mj-tee-08"] },
+    { "id": "std-awwa-c509", "name": "AWWA C509", "owner": "AWWA", "topic": "Resilient-seated gate valves", "status": "Indexed", "revision": "Current placeholder", "relatedProducts": ["v-gate-rw-08", "v-gate-rw-06"] },
+    { "id": "std-awwa-c900", "name": "AWWA C900", "owner": "AWWA", "topic": "PVC pressure pipe and fabricated fittings", "status": "Indexed", "revision": "Current placeholder", "relatedProducts": ["p-c900-08", "p-c900-06"] },
+    { "id": "std-lehi-water", "name": "Lehi City Water Standards", "owner": "Lehi City", "topic": "Approved products, valve boxes, hydrants, trenching, and testing", "status": "Needs review", "revision": "2026 draft", "relatedProducts": ["h-super-centurion-5", "v-gate-rw-08"] }
+  ]
+}

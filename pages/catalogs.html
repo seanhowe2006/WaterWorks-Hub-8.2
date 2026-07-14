@@ -1,0 +1,43 @@
+<section class="catalog-library-page page-section" data-page="catalogs">
+  <div class="module-hero glass-panel">
+    <div>
+      <span class="eyebrow">Catalog Intelligence</span>
+      <h1>Catalog Library</h1>
+      <p>Manage indexed product catalogs, versions, bookmarks, favorites, OCR readiness, and source metadata.</p>
+    </div>
+    <button class="primary-button" data-action="catalog-import"><span data-icon="upload"></span> Import Catalog</button>
+  </div>
+
+  <section id="catalogStats" class="knowledge-stat-grid"></section>
+
+  <section class="catalog-command glass-panel">
+    <form id="catalogSearchForm" class="catalog-search__bar">
+      <span data-icon="search"></span>
+      <input id="catalogSearchInput" type="search" placeholder="Search catalogs, manufacturers, categories, pages, OCR status..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="catalog-controls">
+      <select id="catalogCategoryFilter" aria-label="Catalog category"></select>
+      <select id="catalogSortSelect" aria-label="Catalog sort">
+        <option value="updated">Last updated</option>
+        <option value="manufacturer">Manufacturer</option>
+        <option value="pages">Page count</option>
+        <option value="products">Product count</option>
+      </select>
+      <label class="control-toggle"><input id="catalogFavoritesOnly" type="checkbox"> Favorites</label>
+    </div>
+  </section>
+
+  <section class="knowledge-layout">
+    <aside class="knowledge-sidebar glass-panel">
+      <div class="card-heading compact"><span><small>Recently viewed</small><strong>Catalog activity</strong></span></div>
+      <div id="recentCatalogs" class="knowledge-list"></div>
+      <div class="card-heading compact"><span><small>Pipeline</small><strong>Import readiness</strong></span></div>
+      <div id="catalogPipeline" class="pipeline-list"></div>
+    </aside>
+    <div>
+      <div id="catalogResultsMeta" class="results-line"></div>
+      <div id="catalogGrid" class="catalog-card-grid"></div>
+    </div>
+  </section>
+</section>
